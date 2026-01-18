@@ -1,0 +1,283 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="description" content="Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the Output area."/>
+<meta name="keywords" content="Windows Answer File Generator, windows answer file generator, windows afg, unattended install, windows unattended, answer file generator, windows 7 unattended install, windows 7 unattended, windows server unattended install, windows server unattended, WAFG, windows server 2008 unattended, windows server 2008 unattended install, windows 7 unattend, windows server 2008 unattened, windows server 2008 R2 unattended, unattend install, windows sim, Windows SIM, Windows System Image Manager, windows system image manager, SIM, windows 8 unattended install, windows 8 unattended, windows server 2012 unattended install, windows server 2012 unattended, whs 2011, windows home server 2011, whs 2011 unattended install, windows home server 2011 unattended install, office 2010, office 2010 unattended, office 2010 unattended install, office 2010 silent, office 2010 silent install, office 2013, office 2013 unattended, office 2013 unattended install, office 2013 silent, office 2013 silent install, generic installation key, generic installation keys, installation key, installation keys, client setup key, client setup keys, power plan configurator, power plan config, power plan, powercfg, power config, windows 10 unattended install, windows 10 unattended, windows 10 answer file, windows 10 autounattend, windows vista unattended install, windows vista unattended, windows vista answer file, windows vista autounattend,  windows xp unattended install, windows xp unattended, windows xp answer file, windows xp autounattend"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" type="text/css" href="scripts/styles.css"/>
+<script type="text/javascript" src="scripts/jquery.min.js"></script>
+<script type="text/javascript" src="scripts/office2016.js"></script>
+<script type="text/javascript" src="scripts/menu.js"></script>
+<link rel="icon" type="image/png" href="images/favicon.gif"/>
+<title>Windows Answer File Generator</title>
+</head>
+<body>
+    <div id="page">
+        <div id="header">
+        	<div id="headerTitle">Windows Answer File Generator</div>
+            <div id="headerSubText">Inspired by Windows System Image Manager.</div>
+        </div>
+<div id="bar">
+<ul id="sddm">
+    <li><a href="index.html" ontouchstart="mopen('m6')" onmouseover="mopen('m6')" onmouseout="mclosetime()">Home</a>
+	<div id="m6" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="keys.html">Keys</a>
+		<a href="power7.html">Power Plan 7</a>
+		<a href="power8.html">Power Plan 8</a>
+		<a href="power10.html">Power Plan 10</a>
+	</div>
+	</li>
+    <li><a href="#" ontouchstart="mopen('m1')" onmouseover="mopen('m1')" onmouseout="mclosetime()">Desktop</a>
+	<div id="m1" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="winxp.html">Windows XP</a>
+		<a href="winvista.html">Windows Vista</a>
+		<a href="win7x86_x64.html">Windows 7</a>
+		<a href="win8x86_x64.html">Windows 8 MBR</a>
+		<a href="win8x86_x64_uefi.html">Windows 8 UEFI</a>
+		<a href="win8.1x86_x64.html">Windows 8.1 MBR</a>
+		<a href="win8.1x86_x64_uefi.html">Windows 8.1 UEFI</a>
+		<a href="win10x86_x64.html">Windows 10/11 MBR</a>
+		<a href="win10x86_x64_uefi.html">Windows 10/11 UEFI</a>
+	</div>
+	</li>
+	<li><a href="#" ontouchstart="mopen('m2')" onmouseover="mopen('m2')" onmouseout="mclosetime()">Server</a>
+	    <div id="m2" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="server2008.html">Server 2008/R2</a>
+        <a href="server2012.html">Server 2012</a>
+		<a href="server2012r2.html">Server 2012 R2</a>
+		<a href="server2016.html">Server 2016</a>
+		<a href="server2019.html">Server 2019</a>
+		<a href="sbs2008.html">SBS 2008</a>
+		<a href="sbs2011.html">SBS 2011</a>
+		<a href="whs2011.html">WHS 2011</a>
+        </div>
+	</li>	
+	<li><a href="#" ontouchstart="mopen('m3')" onmouseover="mopen('m3')" onmouseout="mclosetime()">Office</a>
+	    <div id="m3" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="office2010.html">2010</a>
+        <a href="office2013.html">2013</a>
+        <a href="office2016.html">2016</a>
+        </div>
+	</li>	
+	<li><a href="services.html" ontouchstart="mopen('m4')" onmouseover="mopen('m4')" onmouseout="mclosetime()">Services</a>
+	    <div id="m4" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="win7services.html">Windows 7</a>
+        <a href="win8services.html">Windows 8</a>
+        <a href="win8.1services.html">Windows 8.1</a>
+        <a href="win10services.html">Windows 10/11</a>
+        </div>
+	</li>
+	<li><a href="tutorial.html">Tutorial</a></li>
+    <li><a href="contact.html" ontouchstart="mopen('m5')" onmouseover="mopen('m5')" onmouseout="mclosetime()">Contact</a>
+	<div id="m5" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+	<a href="termsandconditions.html">EULA</a>
+	<a href="faqs.html">FAQs</a>
+	</div>
+	</li>
+</ul>
+<div style="clear:both"></div>
+</div>
+<div class="contentTitle"><h1>Office 2016</h1></div>
+<div class="contentText">
+<p>Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the "Output" area. This answer file is compatible with Office 2016 x86 and x64.</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Installation Notes</h1>
+<form action="none">
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Location:</td>
+	<td><input type="text" id="Location" onkeyup="update();" tabindex="1"/></td>
+</tr>
+<tr>
+	<td width="27%">Notes:</td>
+	<td><textarea id="Comments" cols="50" rows="5" onkeyup="update();" tabindex="2">Enter your comments here...</textarea></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">General Settings</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Display level:</td>
+<td><select id="DisplayLevel" onkeyup="update();" tabindex="3">
+<option value="None">No Setup UI is displayed</option>
+<option value="Basic" selected="selected">Setup displays basic information</option>
+<option value="Full">Setup displays all UI to the user</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Completion Notice:</td>
+<td><select id="CompletionNotice" onkeyup="update();" tabindex="4">
+<option value="Yes" selected="selected">Setup displays the completion notice</option>
+<option value="No">Setup does not display the completion notice</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Hide Installation Errors:</td>
+<td><select id="SuppressModal" onkeyup="update();" tabindex="5">
+<option value="Yes" selected="selected">Setup does not display error messages</option>
+<option value="No">Setup displays any error messages</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Accept Eula:</td>
+<td><select id="AcceptEula" onkeyup="update();" tabindex="6">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Username:</td>
+<td><input type="text" id="Username" value="" onkeyup="update();" tabindex="7"/></td>
+</tr>
+<tr>
+<td width="27%">User Initials:</td>
+<td><input type="text" id="UserInitials" value="" onkeyup="update();" tabindex="8"/></td>
+</tr>
+<tr>
+<td width="27%">Company Name:</td>
+<td><input type="text" id="CompanyName" value="" onkeyup="update();" tabindex="9"/></td>
+</tr>
+<tr>
+<td width="27%">Product Key:</td>
+<td><input type="text" id="ProductKey1" size="5" value="YC7DK" onkeyup="update();" maxlength="5" tabindex="10"/>-<input type="text" id="ProductKey2" maxlength="5" size="5" value="G2NP3" onkeyup="update();" tabindex="11"/>-<input type="text" id="ProductKey3" maxlength="5" size="5" value="2QQC3" onkeyup="update();" tabindex="12"/>-<input type="text" id="ProductKey4" maxlength="5" size="5" value="J6H88" onkeyup="update();" tabindex="13"/>-<input type="text" id="ProductKey5" maxlength="5" size="5" value="GVGXT" onkeyup="update();" tabindex="14"/></td>
+</tr>
+<tr>
+<td width="27%">Auto Activate:</td>
+<td><select id="Autoactivate" onkeyup="update();" tabindex="15">
+<option value="1">Yes</option>
+<option value="0" selected="selected">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Reboot:</td>
+<td><select id="Setup_Reboot" onkeyup="update();" tabindex="16">
+<option value="AutoAlways">Always begin a restart</option>
+<option value="Always">Always prompt for a restart</option>
+<option value="IfNeeded" selected="selected">Prompt for a restart if needed</option>
+<option value="AutoIfNeeded">Auto restart if setup requires a restart</option>
+<option value="Never">Never begin or prompt for a restart</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Installation Path:*</td>
+<td><input type="text" id="InstallPath" value="" onkeyup="update();" tabindex="17"/></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<p>* Note: You can use system environment variables in the path. If this element is not specified, Office is installed in <b>%ProgramFiles%\Microsoft Office</b>. E.g. <b>%ProgramFiles%\MyApps</b></p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Install Office Features</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Access:</td>
+	<td><select id="ACCESSFiles" onkeyup="update();" tabindex="18">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Excel:</td>
+	<td><select id="EXCELFiles" onkeyup="update();" tabindex="19">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Lync:</td>
+	<td><select id="LyncCoreFiles" onkeyup="update();" tabindex="21">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">OneNote:</td>
+	<td><select id="OneNoteFiles" onkeyup="update();" tabindex="22">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Outlook:</td>
+	<td><select id="OUTLOOKFiles" onkeyup="update();" tabindex="23">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">PowerPoint:</td>
+	<td><select id="PPTFiles" onkeyup="update();" tabindex="24">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Publisher:</td>
+	<td><select id="PubPrimary" onkeyup="update();" tabindex="25">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">SkyDrive Pro:</td>
+	<td><select id="GrooveFiles2" onkeyup="update();" tabindex="26">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Visio Viewer:</td>
+	<td><select id="VisioPreviewerFiles" onkeyup="update();" tabindex="27">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Word:</td>
+	<td><select id="WORDFiles" onkeyup="update();" tabindex="28">
+	<option value="Absent">The feature is not installed</option>
+	<option value="Advertise">The feature is installed the first time that it is used</option>
+	<option value="Local" selected="selected">The feature is installed on the user's computer</option>
+	</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Output</h1>
+<p>&nbsp;</p>
+<p>You may choose to create the config.xml file automatically by clicking "Download File" link below, or doing it the manual way.</p>
+<p>&nbsp;</p>
+<p>Ensure you select all the text below and copy to a word processor. Paste all the code and select "Save As...". Name the file "config.xml" without the quotations. You will need to specify the location of the configuration file by using "setup.exe /config [path to file]". This can also be used in a batch file to simplify this process. More information can be found <a href="technet.microsoft.com/en-us/library/cc178956%28v=office.14%29.aspx#BKMK_config">here</a>.</p>
+<p>&nbsp;</p>
+<input type="button" value="Highlight All" onclick="javascript:this.form.codeToCopy.focus();this.form.codeToCopy.select();" tabindex="29"/> 
+<textarea id="ResultXml" name="codeToCopy" class="c1" readonly="readonly" rows="1" cols="1" tabindex="30">
+</textarea>
+</form>
+<div id="generated">
+<a href="#" id="DownloadLink">Download File</a>
+</div>
+</div>
+<div class="contentText">
+<p>&nbsp;</p>
+<p>Don't forget to follow us on Facebook.</p>
+<p>&nbsp;</p>
+<a href="www.facebook.com/windowsafg/" target="_blank"><img src="images/facebookicon.png" width="50" height="50" border="0" alt=""/></a>
+</div>  
+</div>
+<div id="footer">Copyright &#169; 2012 - 2023 | 64532</div>
+
+</body>
+</html>

@@ -1,0 +1,453 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="description" content="Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the Output area."/>
+<meta name="keywords" content="Windows Answer File Generator, windows answer file generator, windows afg, unattended install, windows unattended, answer file generator, windows 7 unattended install, windows 7 unattended, windows server unattended install, windows server unattended, WAFG, windows server 2008 unattended, windows server 2008 unattended install, windows 7 unattend, windows server 2008 unattened, windows server 2008 R2 unattended, unattend install, windows sim, Windows SIM, Windows System Image Manager, windows system image manager, SIM, windows 8 unattended install, windows 8 unattended, windows server 2012 unattended install, windows server 2012 unattended, whs 2011, windows home server 2011, whs 2011 unattended install, windows home server 2011 unattended install, office 2010, office 2010 unattended, office 2010 unattended install, office 2010 silent, office 2010 silent install, office 2013, office 2013 unattended, office 2013 unattended install, office 2013 silent, office 2013 silent install, generic installation key, generic installation keys, installation key, installation keys, client setup key, client setup keys, power plan configurator, power plan config, power plan, powercfg, power config, windows 10 unattended install, windows 10 unattended, windows 10 answer file, windows 10 autounattend, windows vista unattended install, windows vista unattended, windows vista answer file, windows vista autounattend,  windows xp unattended install, windows xp unattended, windows xp answer file, windows xp autounattend"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" type="text/css" href="scripts/styles.css"/>
+<script type="text/javascript" src="scripts/jquery.min.js"></script>
+<script type="text/javascript" src="scripts/whs2011.js"></script>
+<script type="text/javascript" src="scripts/menu.js"></script>
+<link rel="icon" type="image/png" href="images/favicon.gif"/>
+<title>Windows Answer File Generator</title>
+</head>
+<body>
+    <div id="page">
+        <div id="header">
+        	<div id="headerTitle">Windows Answer File Generator</div>
+            <div id="headerSubText">Inspired by Windows System Image Manager.</div>
+        </div>
+<div id="bar">
+<ul id="sddm">
+    <li><a href="index.html" ontouchstart="mopen('m6')" onmouseover="mopen('m6')" onmouseout="mclosetime()">Home</a>
+	<div id="m6" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="keys.html">Keys</a>
+		<a href="power7.html">Power Plan 7</a>
+		<a href="power8.html">Power Plan 8</a>
+		<a href="power10.html">Power Plan 10</a>
+	</div>
+	</li>
+    <li><a href="#" ontouchstart="mopen('m1')" onmouseover="mopen('m1')" onmouseout="mclosetime()">Desktop</a>
+	<div id="m1" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="winxp.html">Windows XP</a>
+		<a href="winvista.html">Windows Vista</a>
+		<a href="win7x86_x64.html">Windows 7</a>
+		<a href="win8x86_x64.html">Windows 8 MBR</a>
+		<a href="win8x86_x64_uefi.html">Windows 8 UEFI</a>
+		<a href="win8.1x86_x64.html">Windows 8.1 MBR</a>
+		<a href="win8.1x86_x64_uefi.html">Windows 8.1 UEFI</a>
+		<a href="win10x86_x64.html">Windows 10/11 MBR</a>
+		<a href="win10x86_x64_uefi.html">Windows 10/11 UEFI</a>
+	</div>
+	</li>
+	<li><a href="#" ontouchstart="mopen('m2')" onmouseover="mopen('m2')" onmouseout="mclosetime()">Server</a>
+	    <div id="m2" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="server2008.html">Server 2008/R2</a>
+        <a href="server2012.html">Server 2012</a>
+		<a href="server2012r2.html">Server 2012 R2</a>
+		<a href="server2016.html">Server 2016</a>
+		<a href="server2019.html">Server 2019</a>
+		<a href="sbs2008.html">SBS 2008</a>
+		<a href="sbs2011.html">SBS 2011</a>
+		<a href="whs2011.html">WHS 2011</a>
+        </div>
+	</li>	
+	<li><a href="#" ontouchstart="mopen('m3')" onmouseover="mopen('m3')" onmouseout="mclosetime()">Office</a>
+	    <div id="m3" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="office2010.html">2010</a>
+        <a href="office2013.html">2013</a>
+        <a href="office2016.html">2016</a>
+        </div>
+	</li>	
+	<li><a href="services.html" ontouchstart="mopen('m4')" onmouseover="mopen('m4')" onmouseout="mclosetime()">Services</a>
+	    <div id="m4" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="win7services.html">Windows 7</a>
+        <a href="win8services.html">Windows 8</a>
+        <a href="win8.1services.html">Windows 8.1</a>
+        <a href="win10services.html">Windows 10/11</a>
+        </div>
+	</li>
+	<li><a href="tutorial.html">Tutorial</a></li>
+    <li><a href="contact.html" ontouchstart="mopen('m5')" onmouseover="mopen('m5')" onmouseout="mclosetime()">Contact</a>
+	<div id="m5" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+	<a href="termsandconditions.html">EULA</a>
+	<a href="faqs.html">FAQs</a>
+	</div>
+	</li>
+</ul>
+<div style="clear:both"></div>
+</div>
+<div class="contentTitle"><h1>Windows Answer File Generator for Windows Home Server 2011</h1></div>
+<div class="contentText">
+<p>Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the "Output" area.</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Installation Notes</h1>
+<form action="none">
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Location:</td>
+	<td><input type="text" id="Location" onkeyup="update();" tabindex="1"/></td>
+</tr>
+<tr>
+	<td width="27%">Notes:</td>
+	<td><textarea id="Comments" cols="50" rows="5" onkeyup="update();" tabindex="2">Enter your comments here...</textarea></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">WinPE</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">System Requirements Check:*</td>
+	<td>
+	<select id="CheckReqs" onkeyup="update();" tabindex="3">
+	<option value="1" selected="selected">Yes</option>
+	<option value="0">No</option>
+	</select>
+	</td>
+</tr>
+<tr>
+	<td width="27%">Install to disk:</td>
+	<td><select name="InstallDisk" id="InstallDisk" onkeyup="update();" tabindex="4">
+	<option value="0" selected="selected">0</option>
+	<option value="1">1</option>
+	<option value="2">2</option>
+	<option value="3">3</option>
+	<option value="4">4</option>
+	<option value="5">5</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Format Disk:</td>
+	<td><select name="ConfigDisk" id="ConfigDisk" onkeyup="update();" tabindex="5">
+	<option value="1" selected="selected">Yes</option>
+	<option value="0">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Partition Size: (in MB)</td>
+	<td><input type="text" id="PartitionSize" value="MAX" onkeyup="update();" tabindex="6"/></td>
+</tr>
+<tr>
+	<td width="27%">Product Key:</td>
+	<td><input type="text" id="ProductKey1" size="5" value="YQXDR" onkeyup="update();caps(this.id);" maxlength="5" tabindex="7"/>-<input type="text" id="ProductKey2" maxlength="5" size="5" value="G2MBV" onkeyup="update();caps(this.id);" tabindex="8"/>-<input type="text" id="ProductKey3" maxlength="5" size="5" value="63VW2" onkeyup="update();caps(this.id);" tabindex="9"/>-<input type="text" id="ProductKey4" maxlength="5" size="5" value="JX8J2" onkeyup="update();caps(this.id);" tabindex="10"/>-<input type="text" id="ProductKey5" maxlength="5" size="5" value="FVTVG" onkeyup="update();caps(this.id);" tabindex="11"/></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Initial Configuration</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Accept EULA:</td>
+	<td><select name="AcceptEULA" id="AcceptEULA" onkeyup="update();" tabindex="12">
+	<option value="True" selected="selected">Yes</option>
+	<option value="False">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Server Name:</td>
+	<td><input type="text" id="ServerName" value="WHS" onkeyup="update();" tabindex="13"/></td>
+</tr>
+<tr>
+	<td width="27%">Configure Updates:</td>
+	<td><select name="Updates" id="Updates" onkeyup="update();" tabindex="14">
+	<option value="All" selected="selected">Use recommended settings</option>
+	<option value="Updates">Install important updates only</option>
+	<option value="None">Do not check for updates</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Country:</td>
+	<td><select name="Country" id="Country" onkeyup="update();" tabindex="15">
+		<option value="AF">Afghanistan</option>
+		<option value="AX">Aland Islands</option>
+		<option value="AL">Albania</option>
+		<option value="DZ">Algeria</option>
+		<option value="AS">American Samoa</option>
+		<option value="AD">Andorra</option>
+		<option value="AO">Angola</option>
+		<option value="AI">Anguilla</option>
+		<option value="AQ">Antarctica</option>
+		<option value="AG">Antigua and Barbuda</option>
+		<option value="AR">Argentina</option>
+		<option value="AM">Armenia</option>
+		<option value="AW">Aruba</option>
+		<option value="AU" selected="selected">Australia</option>
+		<option value="AT">Austria</option>
+		<option value="AZ">Azerbaijan</option>
+		<option value="BS">Bahamas</option>
+		<option value="BH">Bahrain</option>
+		<option value="BD">Bangladesh</option>
+		<option value="BB">Barbados</option>
+		<option value="BY">Belarus</option>
+		<option value="BE">Belgium</option>
+		<option value="BZ">Belize</option>
+		<option value="BJ">Benin</option>
+		<option value="BM">Bermuda</option>
+		<option value="BT">Bhutan</option>
+		<option value="BO">Bolivia, Plurinational State of</option>
+		<option value="BQ">Bonaire, Sint Eustatius and Saba</option>
+		<option value="BA">Bosnia and Herzegovina</option>
+		<option value="BW">Botswana</option>
+		<option value="BV">Bouvet Island</option>
+		<option value="BR">Brazil</option>
+		<option value="IO">British Indian Ocean Territory</option>
+		<option value="BN">Brunei Darussalam</option>
+		<option value="BG">Bulgaria</option>
+		<option value="BF">Burkina Faso</option>
+		<option value="BI">Burundi</option>
+		<option value="KH">Cambodia</option>
+		<option value="CM">Cameroon</option>
+		<option value="CA">Canada</option>
+		<option value="CV">Cape Verde</option>
+		<option value="KY">Cayman Islands</option>
+		<option value="CF">Central African Republic</option>
+		<option value="TD">Chad</option>
+		<option value="CL">Chile</option>
+		<option value="CN">China</option>
+		<option value="CX">Christmas Island</option>
+		<option value="CC">Cocos (Keeling) Islands</option>
+		<option value="CO">Colombia</option>
+		<option value="KM">Comoros</option>
+		<option value="CG">Congo</option>
+		<option value="CD">Congo, the Democratic Republic of the</option>
+		<option value="CK">Cook Islands</option>
+		<option value="CR">Costa Rica</option>
+		<option value="CI">Cote d'Ivoire</option>
+		<option value="HR">Croatia</option>
+		<option value="CU">Cuba</option>
+		<option value="CW">Curacao</option>
+		<option value="CY">Cyprus</option>
+		<option value="CZ">Czech Republic</option>
+		<option value="DK">Denmark</option>
+		<option value="DJ">Djibouti</option>
+		<option value="DM">Dominica</option>
+		<option value="DO">Dominican Republic</option>
+		<option value="EC">Ecuador</option>
+		<option value="EG">Egypt</option>
+		<option value="SV">El Salvador</option>
+		<option value="GQ">Equatorial Guinea</option>
+		<option value="ER">Eritrea</option>
+		<option value="EE">Estonia</option>
+		<option value="ET">Ethiopia</option>
+		<option value="FK">Falkland Islands (Malvinas)</option>
+		<option value="FO">Faroe Islands</option>
+		<option value="FJ">Fiji</option>
+		<option value="FI">Finland</option>
+		<option value="FR">France</option>
+		<option value="GF">French Guiana</option>
+		<option value="PF">French Polynesia</option>
+		<option value="TF">French Southern Territories</option>
+		<option value="GA">Gabon</option>
+		<option value="GM">Gambia</option>
+		<option value="GE">Georgia</option>
+		<option value="DE">Germany</option>
+		<option value="GH">Ghana</option>
+		<option value="GI">Gibraltar</option>
+		<option value="GR">Greece</option>
+		<option value="GL">Greenland</option>
+		<option value="GD">Grenada</option>
+		<option value="GP">Guadeloupe</option>
+		<option value="GU">Guam</option>
+		<option value="GT">Guatemala</option>
+		<option value="GG">Guernsey</option>
+		<option value="GN">Guinea</option>
+		<option value="GW">Guinea-Bissau</option>
+		<option value="GY">Guyana</option>
+		<option value="HT">Haiti</option>
+		<option value="HM">Heard Island and McDonald Islands</option>
+		<option value="VA">Holy See (Vatican City State)</option>
+		<option value="HN">Honduras</option>
+		<option value="HK">Hong Kong</option>
+		<option value="HU">Hungary</option>
+		<option value="IS">Iceland</option>
+		<option value="IN">India</option>
+		<option value="ID">Indonesia</option>
+		<option value="IR">Iran, Islamic Republic of</option>
+		<option value="IQ">Iraq</option>
+		<option value="IE">Ireland</option>
+		<option value="IM">Isle of Man</option>
+		<option value="IL">Israel</option>
+		<option value="IT">Italy</option>
+		<option value="JM">Jamaica</option>
+		<option value="JP">Japan</option>
+		<option value="JE">Jersey</option>
+		<option value="JO">Jordan</option>
+		<option value="KZ">Kazakhstan</option>
+		<option value="KE">Kenya</option>
+		<option value="KI">Kiribati</option>
+		<option value="KP">Korea, Democratic People's Republic of</option>
+		<option value="KR">Korea, Republic of</option>
+		<option value="KW">Kuwait</option>
+		<option value="KG">Kyrgyzstan</option>
+		<option value="LA">Lao People's Democratic Republic</option>
+		<option value="LV">Latvia</option>
+		<option value="LB">Lebanon</option>
+		<option value="LS">Lesotho</option>
+		<option value="LR">Liberia</option>
+		<option value="LY">Libya</option>
+		<option value="LI">Liechtenstein</option>
+		<option value="LT">Lithuania</option>
+		<option value="LU">Luxembourg</option>
+		<option value="MO">Macao</option>
+		<option value="MK">Macedonia, The Former Yugoslav Republic of</option>
+		<option value="MG">Madagascar</option>
+		<option value="MW">Malawi</option>
+		<option value="MY">Malaysia</option>
+		<option value="MV">Maldives</option>
+		<option value="ML">Mali</option>
+		<option value="MT">Malta</option>
+		<option value="MH">Marshall Islands</option>
+		<option value="MQ">Martinique</option>
+		<option value="MR">Mauritania</option>
+		<option value="MU">Mauritius</option>
+		<option value="YT">Mayotte</option>
+		<option value="MX">Mexico</option>
+		<option value="FM">Micronesia, Federated States of</option>
+		<option value="MD">Moldova, Republic of</option>
+		<option value="MC">Monaco</option>
+		<option value="MN">Mongolia</option>
+		<option value="ME">Montenegro</option>
+		<option value="MS">Montserrat</option>
+		<option value="MA">Morocco</option>
+		<option value="MZ">Mozambique</option>
+		<option value="MM">Myanmar</option>
+		<option value="NA">Namibia</option>
+		<option value="NR">Nauru</option>
+		<option value="NP">Nepal</option>
+		<option value="NL">Netherlands</option>
+		<option value="NC">New Caledonia</option>
+		<option value="NZ">New Zealand</option>
+		<option value="NI">Nicaragua</option>
+		<option value="NE">Niger</option>
+		<option value="NG">Nigeria</option>
+		<option value="NU">Niue</option>
+		<option value="NF">Norfolk Island</option>
+		<option value="MP">Northern Mariana Islands</option>
+		<option value="NO">Norway</option>
+		<option value="OM">Oman</option>
+		<option value="PK">Pakistan</option>
+		<option value="PW">Palau</option>
+		<option value="PS">Palestine, State of</option>
+		<option value="PA">Panama</option>
+		<option value="PG">Papua New Guinea</option>
+		<option value="PY">Paraguay</option>
+		<option value="PE">Peru</option>
+		<option value="PH">Philippines</option>
+		<option value="PN">Pitcairn</option>
+		<option value="PL">Poland</option>
+		<option value="PT">Portugal</option>
+		<option value="PR">Puerto Rico</option>
+		<option value="QA">Qatar</option>
+		<option value="RE">Reunion</option>
+		<option value="RO">Romania</option>
+		<option value="RU">Russian Federation</option>
+		<option value="RW">Rwanda</option>
+		<option value="BL">Saint Barthelemy</option>
+		<option value="SH">Saint Helena, Ascension and Tristan da Cunha</option>
+		<option value="KN">Saint Kitts and Nevis</option>
+		<option value="LC">Saint Lucia</option>
+		<option value="MF">Saint Martin (French part)</option>
+		<option value="PM">Saint Pierre and Miquelon</option>
+		<option value="VC">Saint Vincent and the Grenadines</option>
+		<option value="WS">Samoa</option>
+		<option value="SM">San Marino</option>
+		<option value="ST">Sao Tome and Principe</option>
+		<option value="SA">Saudi Arabia</option>
+		<option value="SN">Senegal</option>
+		<option value="RS">Serbia</option>
+		<option value="SC">Seychelles</option>
+		<option value="SL">Sierra Leone</option>
+		<option value="SG">Singapore</option>
+		<option value="SX">Sint Maarten (Dutch part)</option>
+		<option value="SK">Slovakia</option>
+		<option value="SI">Slovenia</option>
+		<option value="SB">Solomon Islands</option>
+		<option value="SO">Somalia</option>
+		<option value="ZA">South Africa</option>
+		<option value="GS">South Georgia and the South Sandwich Islands</option>
+		<option value="SS">South Sudan</option>
+		<option value="ES">Spain</option>
+		<option value="LK">Sri Lanka</option>
+		<option value="SD">Sudan</option>
+		<option value="SR">Suriname</option>
+		<option value="SJ">Svalbard and Jan Mayen</option>
+		<option value="SZ">Swaziland</option>
+		<option value="SE">Sweden</option>
+		<option value="CH">Switzerland</option>
+		<option value="SY">Syrian Arab Republic</option>
+		<option value="TW">Taiwan, Province of China</option>
+		<option value="TJ">Tajikistan</option>
+		<option value="TZ">Tanzania, United Republic of</option>
+		<option value="TH">Thailand</option>
+		<option value="TL">Timor-Leste</option>
+		<option value="TG">Togo</option>
+		<option value="TK">Tokelau</option>
+		<option value="TO">Tonga</option>
+		<option value="TT">Trinidad and Tobago</option>
+		<option value="TN">Tunisia</option>
+		<option value="TR">Turkey</option>
+		<option value="TM">Turkmenistan</option>
+		<option value="TC">Turks and Caicos Islands</option>
+		<option value="TV">Tuvalu</option>
+		<option value="UG">Uganda</option>
+		<option value="UA">Ukraine</option>
+		<option value="AE">United Arab Emirates</option>
+		<option value="GB">United Kingdom</option>
+		<option value="US">United States</option>
+		<option value="UM">United States Minor Outlying Islands</option>
+		<option value="UY">Uruguay</option>
+		<option value="UZ">Uzbekistan</option>
+		<option value="VU">Vanuatu</option>
+		<option value="VE">Venezuela, Bolivarian Republic of</option>
+		<option value="VN">Viet Nam</option>
+		<option value="VG">Virgin Islands, British</option>
+		<option value="VI">Virgin Islands, U.S.</option>
+		<option value="WF">Wallis and Futuna</option>
+		<option value="EH">Western Sahara</option>
+		<option value="YE">Yemen</option>
+		<option value="ZM">Zambia</option>
+		<option value="ZW">Zimbabwe</option>
+	</select></td>
+</tr>
+<tr>
+	<td width="27%">Password:</td>
+	<td><input type="text" id="Password" value="Password" onkeyup="update();" tabindex="16"/></td>
+</tr>
+<tr>
+	<td width="27%">Password Hint:</td>
+	<td><input type="text" id="Hint" value="Hint" onkeyup="update();" tabindex="17"/></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<p>* Note: If you are installing WHS 2011 to a virtual machine or drive less than 160GB, you will fail the system requirements check when installing. You can disable the system check by selecting "No".</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Output</h1>
+<p>&nbsp;</p>
+<p>You may choose to create the cfg.ini file automatically by clicking "Download File" link below, or doing it the manual way.</p>
+<p>&nbsp;</p>
+<p>Ensure you select all the text below and copy to a word processor. Paste all the code and select "Save As...". Name the file "cfg.ini" without the quotations. Place this file in the root of a USB drive and come back to a fresh  install of Windows Home Server 2011.</p>
+<p>&nbsp;</p>
+<input type="button" value="Highlight All" onclick="javascript:this.form.codeToCopy.focus();this.form.codeToCopy.select();" tabindex="18"/> 
+<textarea id="ResultXml" name="codeToCopy" class="c1" readonly="readonly" rows="1" cols="1" tabindex="19">
+</textarea>
+</form>
+<div id="generated">
+<a href="#" id="DownloadLink">Download File</a>
+</div>
+</div>
+<div class="contentText">
+<p>&nbsp;</p>
+<p>Don't forget to follow us on Facebook.</p>
+<p>&nbsp;</p>
+<a href="www.facebook.com/windowsafg/" target="_blank"><img src="images/facebookicon.png" width="50" height="50" border="0" alt=""/></a>
+</div>  
+</div>
+<div id="footer">Copyright &#169; 2012 - 2023 | 64532</div>
+
+</body>
+</html>

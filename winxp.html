@@ -1,0 +1,652 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="description" content="Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the Output area."/>
+<meta name="keywords" content="Windows Answer File Generator, windows answer file generator, windows afg, unattended install, windows unattended, answer file generator, windows 7 unattended install, windows 7 unattended, windows server unattended install, windows server unattended, WAFG, windows server 2008 unattended, windows server 2008 unattended install, windows 7 unattend, windows server 2008 unattened, windows server 2008 R2 unattended, unattend install, windows sim, Windows SIM, Windows System Image Manager, windows system image manager, SIM, windows 8 unattended install, windows 8 unattended, windows server 2012 unattended install, windows server 2012 unattended, whs 2011, windows home server 2011, whs 2011 unattended install, windows home server 2011 unattended install, office 2010, office 2010 unattended, office 2010 unattended install, office 2010 silent, office 2010 silent install, office 2013, office 2013 unattended, office 2013 unattended install, office 2013 silent, office 2013 silent install, generic installation key, generic installation keys, installation key, installation keys, client setup key, client setup keys, power plan configurator, power plan config, power plan, powercfg, power config, windows 10 unattended install, windows 10 unattended, windows 10 answer file, windows 10 autounattend, windows vista unattended install, windows vista unattended, windows vista answer file, windows vista autounattend,  windows xp unattended install, windows xp unattended, windows xp answer file, windows xp autounattend"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" type="text/css" href="scripts/styles.css"/>
+<script type="text/javascript" src="scripts/jquery.min.js"></script>
+<script type="text/javascript" src="scripts/winxp.js"></script>
+<script type="text/javascript" src="scripts/menu.js"></script>
+<link rel="icon" type="image/png" href="images/favicon.gif"/>
+<title>Windows Answer File Generator</title>
+</head>
+<body>
+    <div id="page">
+        <div id="header">
+        	<div id="headerTitle">Windows Answer File Generator</div>
+            <div id="headerSubText">Inspired by Windows System Image Manager.</div>
+        </div>
+<div id="bar">
+<ul id="sddm">
+    <li><a href="index.html" ontouchstart="mopen('m6')" onmouseover="mopen('m6')" onmouseout="mclosetime()">Home</a>
+	<div id="m6" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="keys.html">Keys</a>
+		<a href="power7.html">Power Plan 7</a>
+		<a href="power8.html">Power Plan 8</a>
+		<a href="power10.html">Power Plan 10</a>
+	</div>
+	</li>
+    <li><a href="#" ontouchstart="mopen('m1')" onmouseover="mopen('m1')" onmouseout="mclosetime()">Desktop</a>
+	<div id="m1" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="winxp.html">Windows XP</a>
+		<a href="winvista.html">Windows Vista</a>
+		<a href="win7x86_x64.html">Windows 7</a>
+		<a href="win8x86_x64.html">Windows 8 MBR</a>
+		<a href="win8x86_x64_uefi.html">Windows 8 UEFI</a>
+		<a href="win8.1x86_x64.html">Windows 8.1 MBR</a>
+		<a href="win8.1x86_x64_uefi.html">Windows 8.1 UEFI</a>
+		<a href="win10x86_x64.html">Windows 10/11 MBR</a>
+		<a href="win10x86_x64_uefi.html">Windows 10/11 UEFI</a>
+	</div>
+	</li>
+	<li><a href="#" ontouchstart="mopen('m2')" onmouseover="mopen('m2')" onmouseout="mclosetime()">Server</a>
+	    <div id="m2" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="server2008.html">Server 2008/R2</a>
+        <a href="server2012.html">Server 2012</a>
+		<a href="server2012r2.html">Server 2012 R2</a>
+		<a href="server2016.html">Server 2016</a>
+		<a href="server2019.html">Server 2019</a>
+		<a href="sbs2008.html">SBS 2008</a>
+		<a href="sbs2011.html">SBS 2011</a>
+		<a href="whs2011.html">WHS 2011</a>
+        </div>
+	</li>	
+	<li><a href="#" ontouchstart="mopen('m3')" onmouseover="mopen('m3')" onmouseout="mclosetime()">Office</a>
+	    <div id="m3" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="office2010.html">2010</a>
+        <a href="office2013.html">2013</a>
+        <a href="office2016.html">2016</a>
+        </div>
+	</li>	
+	<li><a href="services.html" ontouchstart="mopen('m4')" onmouseover="mopen('m4')" onmouseout="mclosetime()">Services</a>
+	    <div id="m4" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="win7services.html">Windows 7</a>
+        <a href="win8services.html">Windows 8</a>
+        <a href="win8.1services.html">Windows 8.1</a>
+        <a href="win10services.html">Windows 10/11</a>
+        </div>
+	</li>
+	<li><a href="tutorial.html">Tutorial</a></li>
+    <li><a href="contact.html" ontouchstart="mopen('m5')" onmouseover="mopen('m5')" onmouseout="mclosetime()">Contact</a>
+	<div id="m5" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+	<a href="termsandconditions.html">EULA</a>
+	<a href="faqs.html">FAQs</a>
+	</div>
+	</li>
+</ul>
+<div style="clear:both"></div>
+</div>
+<div class="contentTitle"><h1>Windows XP Answer File Generator for x86 and x64 processors</h1></div>
+<div class="contentText">
+<p>Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the "Output" area.</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Installation Notes</h1>
+<form action="none">
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Location:</td>
+	<td><input type="text" id="Location" onkeyup="update();" tabindex="1"/></td>
+</tr>
+<tr>
+	<td width="27%">Notes:</td>
+	<td><textarea id="Comments" cols="50" rows="5" onkeyup="update();" tabindex="2">Enter your comments here...</textarea></td>
+</tr>
+</table>
+<h1 class="subHeading">Data</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Auto Partition:</td>
+<td><select id="AutoPartition" onkeyup="update();" tabindex="3">
+<option value="1" selected="selected">Yes</option>
+<option value="0">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">MS DOS Initiated:</td>
+<td><select id="MsDosInitiated" onkeyup="update();" tabindex="4">
+<option value="1">Yes</option>
+<option value="0" selected="selected">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Unattended Install:</td>
+<td><select id="UnattendedInstall" onkeyup="update();" tabindex="5">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Automatic Updates:</td>
+<td><select id="AutomaticUpdates" onkeyup="update();" tabindex="6">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Unattended</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Unattend Mode:</td>
+<td><select id="UnattendMode" onkeyup="update();" tabindex="7">
+<option value="DefaultHide">DefaultHide</option>
+<option value="FullUnattended" selected="selected">FullUnattended</option>
+<option value="GuiAttended">GuiAttended</option>
+<option value="ProvideDefault">ProvideDefault</option>
+<option value="ReadOnly">ReadOnly</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">OEM Skip Eula:</td>
+<td><select id="OemSkipEula" onkeyup="update();" tabindex="8">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">OEM Preinstall:</td>
+<td><select id="OemPreinstall" onkeyup="update();" tabindex="9">
+<option value="Yes">Yes</option>
+<option value="No" selected="selected">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Target Path:</td>
+<td><input type="text" id="TargetPath" value="\Windows" onkeyup="update();" maxlength="256" tabindex="10"/></td>
+</tr>
+<tr>
+<td width="27%">Auto Activate:</td>
+<td><select id="AutoActivate" onkeyup="update();" tabindex="11">
+<option value="Yes">Yes</option>
+<option value="No" selected="selected">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">FileSystem:</td>
+<td><select id="FileSystem" onkeyup="update();" tabindex="12">
+<option value="NTFS" selected="selected">NTFS</option>
+<option value="FAT32">FAT32</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Wait For Reboot:</td>
+<td><select id="WaitForReboot" onkeyup="update();" tabindex="13">
+<option value="Yes">Yes</option>
+<option value="No" selected="selected">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">No Wait After Text Mode:</td>
+<td><select id="NoWaitAfterTextMode" onkeyup="update();" tabindex="14">
+<option value="1" selected="selected">Yes</option>
+<option value="0">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">No Wait After GUI Mode:</td>
+<td><select id="NoWaitAfterGUIMode" onkeyup="update();" tabindex="15">
+<option value="1" selected="selected">Yes</option>
+<option value="0">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Repartition:</td>
+<td><select id="Repartition" onkeyup="update();" tabindex="16">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Unattend Switch:</td>
+<td><select id="UnattendSwitch" onkeyup="update();" tabindex="17">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Regional Settings</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Language:</td>
+<td><select name="Language" id="Language" onkeyup="update();" tabindex="18">
+<option value="436">Afrikaans - South Africa</option>
+<option value="041c">Albanian - Albania</option>
+<option value="484">Alsatian</option>
+<option value="045e">Amharic - Ethiopia</option>
+<option value="401">Arabic - Saudi Arabia</option>
+<option value="1401">Arabic - Algeria</option>
+<option value="3c01">Arabic - Bahrain</option>
+<option value="0c01">Arabic - Egypt</option>
+<option value="801">Arabic - Iraq</option>
+<option value="2c01">Arabic - Jordan</option>
+<option value="3401">Arabic - Kuwait</option>
+<option value="3001">Arabic - Lebanon</option>
+<option value="1001">Arabic - Libya</option>
+<option value="1801">Arabic - Morocco</option>
+<option value="2001">Arabic - Oman</option>
+<option value="4001">Arabic - Qatar</option>
+<option value="2801">Arabic - Syria</option>
+<option value="1c01">Arabic - Tunisia</option>
+<option value="3801">Arabic - U.A.E.</option>
+<option value="2401">Arabic - Yemen</option>
+<option value="042b">Armenian - Armenia</option>
+<option value="044d">Assamese</option>
+<option value="082c">Azeri (Cyrillic)</option>
+<option value="042c">Azeri (Latin)</option>
+<option value="046d">Bashkir</option>
+<option value="042d">Basque</option>
+<option value="423">Belarusian</option>
+<option value="445">Bengali (India)</option>
+<option value="845">Bengali (Bangladesh)</option>
+<option value="141A">Bosnian (Bosnia/Herzegovina)</option>
+<option value="047e">Breton</option>
+<option value="402">Bulgarian</option>
+<option value="455">Burmese</option>
+<option value="403">Catalan</option>
+<option value="045c">Cherokee - United States</option>
+<option value="804">Chinese - People's Republic of China</option>
+<option value="1004">Chinese - Singapore</option>
+<option value="404">Chinese - Taiwan</option>
+<option value="0c04">Chinese - Hong Kong SAR</option>
+<option value="1404">Chinese - Macao SAR</option>
+<option value="483">Corsican</option>
+<option value="041a">Croatian</option>
+<option value="101a">Croatian (Bosnia/Herzegovina)</option>
+<option value="405">Czech</option>
+<option value="406">Danish</option>
+<option value="048c">Dari</option>
+<option value="465">Divehi</option>
+<option value="413">Dutch - Netherlands</option>
+<option value="813">Dutch - Belgium</option>
+<option value="466">Edo</option>
+<option value="409">English - United States</option>
+<option value="809">English - United Kingdom</option>
+<option value="0c09" selected="selected">English - Australia</option>
+<option value="2809">English - Belize</option>
+<option value="1009">English - Canada</option>
+<option value="2409">English - Caribbean</option>
+<option value="3c09">English - Hong Kong SAR</option>
+<option value="4009">English - India</option>
+<option value="3809">English - Indonesia</option>
+<option value="1809">English - Ireland</option>
+<option value="2009">English - Jamaica</option>
+<option value="4409">English - Malaysia</option>
+<option value="1409">English - New Zealand</option>
+<option value="3409">English - Philippines</option>
+<option value="4809">English - Singapore</option>
+<option value="1c09">English - South Africa</option>
+<option value="2c09">English - Trinidad</option>
+<option value="3009">English - Zimbabwe</option>
+<option value="425">Estonian</option>
+<option value="438">Faroese</option>
+<option value="429">Farsi</option>
+<option value="464">Filipino</option>
+<option value="040b">Finnish</option>
+<option value="040c">French - France</option>
+<option value="080c">French - Belgium</option>
+<option value="2c0c">French - Cameroon</option>
+<option value="0c0c">French - Canada</option>
+<option value="240c">French - Democratic Rep. of Congo</option>
+<option value="300c">French - Cote d'Ivoire</option>
+<option value="3c0c">French - Haiti</option>
+<option value="140c">French - Luxembourg</option>
+<option value="340c">French - Mali</option>
+<option value="180c">French - Monaco</option>
+<option value="380c">French - Morocco</option>
+<option value="e40c">French - North Africa</option>
+<option value="200c">French - Reunion</option>
+<option value="280c">French - Senegal</option>
+<option value="100c">French - Switzerland</option>
+<option value="1c0c">French - West Indies</option>
+<option value="462">Frisian - Netherlands</option>
+<option value="467">Fulfulde - Nigeria</option>
+<option value="042f">FYRO Macedonian</option>
+<option value="456">Galician</option>
+<option value="437">Georgian</option>
+<option value="407">German - Germany</option>
+<option value="0c07">German - Austria</option>
+<option value="1407">German - Liechtenstein</option>
+<option value="1007">German - Luxembourg</option>
+<option value="807">German - Switzerland</option>
+<option value="408">Greek</option>
+<option value="046f">Greenlandic</option>
+<option value="474">Guarani - Paraguay</option>
+<option value="447">Gujarati</option>
+<option value="468">Hausa - Nigeria</option>
+<option value="475">Hawaiian - United States</option>
+<option value="040d">Hebrew</option>
+<option value="439">Hindi</option>
+<option value="040e">Hungarian</option>
+<option value="469">Ibibio - Nigeria</option>
+<option value="040f">Icelandic</option>
+<option value="470">Igbo - Nigeria</option>
+<option value="421">Indonesian</option>
+<option value="045d">Inuktitut</option>
+<option value="083c">Irish</option>
+<option value="410">Italian - Italy</option>
+<option value="810">Italian - Switzerland</option>
+<option value="411">Japanese</option>
+<option value="486">K'iche</option>
+<option value="044b">Kannada</option>
+<option value="471">Kanuri - Nigeria</option>
+<option value="860">Kashmiri</option>
+<option value="460">Kashmiri (Arabic)</option>
+<option value="043f">Kazakh</option>
+<option value="453">Khmer</option>
+<option value="487">Kinyarwanda</option>
+<option value="457">Konkani</option>
+<option value="412">Korean</option>
+<option value="440">Kyrgyz (Cyrillic)</option>
+<option value="454">Lao</option>
+<option value="476">Latin</option>
+<option value="426">Latvian</option>
+<option value="427">Lithuanian</option>
+<option value="046e">Luxembourgish</option>
+<option value="043e">Malay - Malaysia</option>
+<option value="083e">Malay - Brunei Darussalam</option>
+<option value="044c">Malayalam</option>
+<option value="043a">Maltese</option>
+<option value="458">Manipuri</option>
+<option value="481">Maori - New Zealand</option>
+<option value="471">Mapudungun</option>
+<option value="044e">Marathi</option>
+<option value="047c">Mohawk</option>
+<option value="450">Mongolian (Cyrillic)</option>
+<option value="850">Mongolian (Mongolian)</option>
+<option value="461">Nepali</option>
+<option value="861">Nepali - India</option>
+<option value="414">Norwegian (Bokmål)</option>
+<option value="814">Norwegian (Nynorsk)</option>
+<option value="482">Occitan</option>
+<option value="448">Oriya</option>
+<option value="472">Oromo</option>
+<option value="479">Papiamentu</option>
+<option value="463">Pashto</option>
+<option value="415">Polish</option>
+<option value="416">Portuguese - Brazil</option>
+<option value="816">Portuguese - Portugal</option>
+<option value="446">Punjabi</option>
+<option value="846">Punjabi (Pakistan)</option>
+<option value="046B">Quecha - Bolivia</option>
+<option value="086B">Quecha - Ecuador</option>
+<option value="0C6B">Quecha - Peru</option>
+<option value="417">Rhaeto-Romanic</option>
+<option value="418">Romanian</option>
+<option value="818">Romanian - Moldava</option>
+<option value="419">Russian</option>
+<option value="819">Russian - Moldava</option>
+<option value="043b">Sami (Lappish)</option>
+<option value="044f">Sanskrit</option>
+<option value="043c">Scottish Gaelic</option>
+<option value="046c">Sepedi</option>
+<option value="0c1a">Serbian (Cyrillic)</option>
+<option value="081a">Serbian (Latin)</option>
+<option value="459">Sindhi - India</option>
+<option value="859">Sindhi - Pakistan</option>
+<option value="045b">Sinhalese - Sri Lanka</option>
+<option value="041b">Slovak</option>
+<option value="424">Slovenian</option>
+<option value="477">Somali</option>
+<option value="042e">Sorbian</option>
+<option value="0c0a">Spanish - Spain (Modern Sort)</option>
+<option value="040a">Spanish - Spain (Traditional Sort)</option>
+<option value="2c0a">Spanish - Argentina</option>
+<option value="400a">Spanish - Bolivia</option>
+<option value="340a">Spanish - Chile</option>
+<option value="240a">Spanish - Colombia</option>
+<option value="140a">Spanish - Costa Rica</option>
+<option value="1c0a">Spanish - Dominican Republic</option>
+<option value="300a">Spanish - Ecuador</option>
+<option value="440a">Spanish - El Salvador</option>
+<option value="100a">Spanish - Guatemala</option>
+<option value="480a">Spanish - Honduras</option>
+<option value="580a">Spanish - Latin America</option>
+<option value="080a">Spanish - Mexico</option>
+<option value="4c0a">Spanish - Nicaragua</option>
+<option value="180a">Spanish - Panama</option>
+<option value="3c0a">Spanish - Paraguay</option>
+<option value="280a">Spanish - Peru</option>
+<option value="500a">Spanish - Puerto Rico</option>
+<option value="540a">Spanish - United States</option>
+<option value="380a">Spanish - Uruguay</option>
+<option value="200a">Spanish - Venezuela</option>
+<option value="430">Sutu</option>
+<option value="441">Swahili</option>
+<option value="041d">Swedish</option>
+<option value="081d">Swedish - Finland</option>
+<option value="045a">Syriac</option>
+<option value="428">Tajik</option>
+<option value="045f">Tamazight (Arabic)</option>
+<option value="085f">Tamazight (Latin)</option>
+<option value="449">Tamil</option>
+<option value="444">Tatar</option>
+<option value="044a">Telugu</option>
+<option value="041e">Thai</option>
+<option value="851">Tibetan - Bhutan</option>
+<option value="451">Tibetan - People's Republic of China</option>
+<option value="873">Tigrigna - Eritrea</option>
+<option value="473">Tigrigna - Ethiopia</option>
+<option value="431">Tsonga</option>
+<option value="432">Tswana</option>
+<option value="041f">Turkish</option>
+<option value="442">Turkmen</option>
+<option value="480">Uighur - China</option>
+<option value="422">Ukrainian</option>
+<option value="420">Urdu</option>
+<option value="820">Urdu - India</option>
+<option value="843">Uzbek (Cyrillic)</option>
+<option value="443">Uzbek (Latin)</option>
+<option value="433">Venda</option>
+<option value="042a">Vietnamese</option>
+<option value="452">Welsh</option>
+<option value="488">Wolof</option>
+<option value="434">Xhosa</option>
+<option value="485">Yakut</option>
+<option value="478">Yi</option>
+<option value="043d">Yiddish</option>
+<option value="046a">Yoruba</option>
+<option value="435">Zulu</option>
+<option value="04ff">HID (Human Interface Device)</option>
+</select></td>
+</tr>
+<tr>
+<td width="27%">Language Group:</td>
+<td><select name="LanguageGroup" id="LanguageGroup" onkeyup="update();" tabindex="19">
+<option value="1" selected="selected">Western Europe and United States</option>
+<option value="2">Central Europe</option>
+<option value="3">Baltic</option>
+<option value="4">Greek</option>
+<option value="5">Cyrillic</option>
+<option value="6">Turkic</option>
+<option value="7">Japanese</option>
+<option value="8">Korean</option>
+<option value="9">Traditional Chinese</option>
+<option value="10">Simplified Chinese</option>
+<option value="11">Thai</option>
+<option value="12">Hebrew</option>
+<option value="13">Arabic</option>
+<option value="14">Vietnamese</option>
+<option value="15">Indic</option>
+<option value="16">Georgian</option>
+<option value="17">Armenian</option>
+</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">GUI Unattended</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Admin Password: (Optional)</td>
+<td><input type="password" id="AdminPassword" value="*" onkeyup="update();" maxlength="256" tabindex="20"/></td>
+</tr>
+<tr>
+<td width="27%">OEM Skip Regional:</td>
+<td><select name="OEMSkipRegional" id="OEMSkipRegional" onkeyup="update();" tabindex="21">
+<option value="1" selected="selected">Yes</option>
+<option value="0">No</option>
+</select></td>
+</tr>
+<tr>
+<td>TimeZone:</td>
+<td><select name="TimeZone" id="TimeZone" onkeyup="update();" tabindex="22">
+<option value="0">(GMT-12:00) International Date Line West</option>
+<option value="1">(GMT-11:00) Midway Island, Samoa</option>
+<option value="2">(GMT-10:00) Hawaii</option>
+<option value="3">(GMT-09:00) Alaska</option>
+<option value="4">(GMT-08:00) Pacific Time (US and Canada); Tijuana</option>
+<option value="10">(GMT-07:00) Mountain Time (US and Canada)</option>
+<option value="13">(GMT-07:00) Chihuahua, La Paz, Mazatlan</option>
+<option value="15">(GMT-07:00) Arizona</option>
+<option value="20">(GMT-06:00) Central Time (US and Canada)</option>
+<option value="25">(GMT-06:00) Saskatchewan</option>
+<option value="30">(GMT-06:00) Guadalajara, Mexico City, Monterrey</option>
+<option value="33">(GMT-06:00) Central America</option>
+<option value="35">(GMT-05:00) Eastern Time (US and Canada)</option>
+<option value="40">(GMT-05:00) Indiana (East)</option>
+<option value="45">(GMT-05:00) Bogota, Lima, Quito</option>
+<option value="50">(GMT-04:00) Atlantic Time (Canada)</option>
+<option value="55">(GMT-04:00) Caracas, La Paz</option>
+<option value="56">(GMT-04:00) Santiago</option>
+<option value="60">(GMT-03:30) Newfoundland</option>
+<option value="65">(GMT-03:00) Brasilia</option>
+<option value="70">(GMT-03:00) Buenos Aires, Georgetown</option>
+<option value="73">(GMT-03:00) Greenland</option>
+<option value="75">(GMT-02:00) Mid-Atlantic</option>
+<option value="80">(GMT-01:00) Azores</option>
+<option value="83">(GMT-01:00) Cape Verde Islands</option>
+<option value="85">(GMT) Greenwich Mean Time : Dublin, Edinburgh, Lisbon, London</option>
+<option value="90">(GMT) Casablanca, Monrovia</option>
+<option value="95">(GMT+01:00) Belgrade, Bratislava, Budapest, Ljubljana, Prague</option>
+<option value="100">(GMT+01:00) Sarajevo, Skopje, Warsaw, Zagreb</option>
+<option value="105">(GMT+01:00) Brussels, Copenhagen, Madrid, Paris</option>
+<option value="110">(GMT+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna</option>
+<option value="113">(GMT+01:00) West Central Africa</option>
+<option value="115">(GMT+02:00) Bucharest</option>
+<option value="120">(GMT+02:00) Cairo</option>
+<option value="125">(GMT+02:00) Helsinki, Kyiv, Riga, Sofia, Tallinn, Vilnius</option>
+<option value="130">(GMT+02:00) Athens, Istanbul, Minsk</option>
+<option value="135">(GMT+02:00) Jerusalem</option>
+<option value="140">(GMT+02:00) Harare, Pretoria</option>
+<option value="145">(GMT+03:00) Moscow, St. Petersburg, Volgograd</option>
+<option value="150">(GMT+03:00) Kuwait, Riyadh</option>
+<option value="155">(GMT+03:00) Nairobi</option>
+<option value="158">(GMT+03:00) Baghdad</option>
+<option value="160">(GMT+03:30) Tehran</option>
+<option value="165">(GMT+04:00) Abu Dhabi, Muscat</option>
+<option value="170">(GMT+04:00) Baku, Tbilisi, Yerevan</option>
+<option value="175">(GMT+04:30) Kabul</option>
+<option value="180">(GMT+05:00) Ekaterinburg</option>
+<option value="185">(GMT+05:00) Islamabad, Karachi, Tashkent</option>
+<option value="190">(GMT+05:30) Chennai, Kolkata, Mumbai, New Delhi</option>
+<option value="193">(GMT+05:45) Kathmandu</option>
+<option value="195">(GMT+06:00) Astana, Dhaka</option>
+<option value="200">(GMT+06:00) Sri Jayawardenepura</option>
+<option value="201">(GMT+06:00) Almaty, Novosibirsk</option>
+<option value="203">(GMT+06:30) Rangoon</option>
+<option value="205">(GMT+07:00) Bangkok, Hanoi, Jakarta</option>
+<option value="207">(GMT+07:00) Krasnoyarsk</option>
+<option value="210">(GMT+08:00) Beijing, Chongqing, Hong Kong SAR, Urumqi</option>
+<option value="215">(GMT+08:00) Kuala Lumpur, Singapore</option>
+<option value="220">(GMT+08:00) Taipei</option>
+<option value="225">(GMT+08:00) Perth</option>
+<option value="227">(GMT+08:00) Irkutsk, Ulaan Bataar</option>
+<option value="230">(GMT+09:00) Seoul</option>
+<option value="235">(GMT+09:00) Osaka, Sapporo, Tokyo</option>
+<option value="240">(GMT+09:00) Yakutsk</option>
+<option value="245">(GMT+09:30) Darwin</option>
+<option value="250">(GMT+09:30) Adelaide</option>
+<option value="255" selected="selected">(GMT+10:00) Canberra, Melbourne, Sydney</option>
+<option value="260">(GMT+10:00) Brisbane</option>
+<option value="265">(GMT+10:00) Hobart</option>
+<option value="270">(GMT+10:00) Vladivostok</option>
+<option value="275">(GMT+10:00) Guam, Port Moresby</option>
+<option value="280">(GMT+11:00) Magadan, Solomon Islands, New Caledonia</option>
+<option value="285">(GMT+12:00) Fiji Islands, Kamchatka, Marshall Islands</option>
+<option value="290">(GMT+12:00) Auckland, Wellington</option>
+<option value="300">(GMT+13:00) Nuku'alofa</option>
+</select></td>
+</tr>
+<tr>
+<td width="200px">OEM Skip Welcome:</td>
+<td><select name="OemSkipWelcome" id="OemSkipWelcome" onkeyup="update();" tabindex="23">
+<option value="1" selected="selected">Yes</option>
+<option value="0">No</option>
+</select></td>
+</tr>
+<tr>
+<td>AutoLogon:</td>
+<td><select name="AutoLogon" id="AutoLogon" onkeyup="update();" tabindex="24">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+<tr>
+<td>Install Network Components:</td>
+<td><select name="InstallDefaultComponents" id="InstallDefaultComponents" onkeyup="update();" tabindex="25">
+<option value="Yes" selected="selected">Yes</option>
+<option value="No">No</option>
+</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">User Data</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+<td width="27%">Full Name:</td>
+<td><input type="text" id="FullName" value="User" onkeyup="update();" maxlength="256" tabindex="26"/></td>
+</tr>
+<tr>
+<td>Computer Name:</td>
+<td><input type="text" name="ComputerName" id="ComputerName" value="-PC" onkeyup="update();" maxlength="256" tabindex="27"/></td>
+</tr>
+<tr>
+<td>Organization Name:</td>
+<td><input type="text" name="OrgName" id="OrgName" value="Organization" onkeyup="update();" tabindex="28"/></td>
+</tr>
+<tr>
+<td width="27%">Product Key:</td>
+<td><input type="text" id="ProductKey1" size="5" value="NG4HW" onkeyup="update();caps(this.id);" maxlength="5" tabindex="29"/>-<input type="text" id="ProductKey2" maxlength="5" size="5" value="VH26C" onkeyup="update();caps(this.id);" tabindex="30"/>-<input type="text" id="ProductKey3" maxlength="5" size="5" value="733KW" onkeyup="update();caps(this.id);" tabindex="31"/>-<input type="text" id="ProductKey4" maxlength="5" size="5" value="K6F98" onkeyup="update();caps(this.id);" tabindex="32"/>-<input type="text" id="ProductKey5" maxlength="5" size="5" value="J8CK4" onkeyup="update();caps(this.id);" tabindex="33"/></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Output</h1>
+<p>&nbsp;</p>
+<p>You may choose to create the winnt.sif file automatically by clicking "Download File" link below, or doing it the manual way.</p>
+<p>&nbsp;</p>
+<p>Ensure you select all the text below and copy to a word processor. Paste all the code and select "Save As...". Name the file "winnt.sif" without the quotations.</p>
+<p>&nbsp;</p>
+<p>Place this file in the i386 folder of your Windows XP disc and come back to a fresh install of Windows XP.</p>
+<p>&nbsp;</p>
+<input type="button" value="Highlight All" onclick="javascript:this.form.codeToCopy.focus();this.form.codeToCopy.select();" tabindex="34"/> 
+<textarea id="ResultXml" name="codeToCopy" class="c1" readonly="readonly" rows="1" cols="1">
+</textarea>
+</form>
+<div id="generated">
+<a href="#" id="DownloadLink">Download File</a>
+<p>&nbsp;</p>
+<p>Check out these other useful tools for Windows 8.1:</p>
+<p>&nbsp;</p>
+<p>Don't forget to follow us on Facebook.</p>
+<p>&nbsp;</p>
+<a href="www.facebook.com/windowsafg/" target="_blank"><img src="images/facebookicon.png" width="50" height="50" border="0" alt=""/></a>
+<p>&nbsp;</p>
+</div>
+</div>
+<div class="contentText">
+</div>  
+</div>
+<div id="footer">Copyright &#169; 2012 - 2023 | 64532</div>
+
+</body>
+</html>

@@ -1,0 +1,2915 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="description" content="Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the Output area."/>
+<meta name="keywords" content="Windows Answer File Generator, windows answer file generator, windows afg, unattended install, windows unattended, answer file generator, windows 7 unattended install, windows 7 unattended, windows server unattended install, windows server unattended, WAFG, windows server 2008 unattended, windows server 2008 unattended install, windows 7 unattend, windows server 2008 unattened, windows server 2008 R2 unattended, unattend install, windows sim, Windows SIM, Windows System Image Manager, windows system image manager, SIM, windows 8 unattended install, windows 8 unattended, windows server 2012 unattended install, windows server 2012 unattended, whs 2011, windows home server 2011, whs 2011 unattended install, windows home server 2011 unattended install, office 2010, office 2010 unattended, office 2010 unattended install, office 2010 silent, office 2010 silent install, office 2013, office 2013 unattended, office 2013 unattended install, office 2013 silent, office 2013 silent install, generic installation key, generic installation keys, installation key, installation keys, client setup key, client setup keys, power plan configurator, power plan config, power plan, powercfg, power config, windows 10 unattended install, windows 10 unattended, windows 10 answer file, windows 10 autounattend, windows vista unattended install, windows vista unattended, windows vista answer file, windows vista autounattend,  windows xp unattended install, windows xp unattended, windows xp answer file, windows xp autounattend"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" type="text/css" href="scripts/styles.css"/>
+<script type="text/javascript" src="scripts/jquery.min.js"></script>
+<script type="text/javascript" src="scripts/menu.js"></script>
+<script type="text/javascript" src="scripts/win10services.js"></script>
+<link rel="icon" type="image/png" href="images/favicon.gif"/>
+<title>Windows Answer File Generator</title>
+</head>
+<body>
+    <div id="page">
+        <div id="header">
+        	<div id="headerTitle">Windows Answer File Generator</div>
+            <div id="headerSubText">Inspired by Windows System Image Manager.</div>
+        </div>
+<div id="bar">
+<ul id="sddm">
+    <li><a href="index.html" ontouchstart="mopen('m6')" onmouseover="mopen('m6')" onmouseout="mclosetime()">Home</a>
+	<div id="m6" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="keys.html">Keys</a>
+		<a href="power7.html">Power Plan 7</a>
+		<a href="power8.html">Power Plan 8</a>
+		<a href="power10.html">Power Plan 10</a>
+	</div>
+	</li>
+    <li><a href="#" ontouchstart="mopen('m1')" onmouseover="mopen('m1')" onmouseout="mclosetime()">Desktop</a>
+	<div id="m1" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="winxp.html">Windows XP</a>
+		<a href="winvista.html">Windows Vista</a>
+		<a href="win7x86_x64.html">Windows 7</a>
+		<a href="win8x86_x64.html">Windows 8 MBR</a>
+		<a href="win8x86_x64_uefi.html">Windows 8 UEFI</a>
+		<a href="win8.1x86_x64.html">Windows 8.1 MBR</a>
+		<a href="win8.1x86_x64_uefi.html">Windows 8.1 UEFI</a>
+		<a href="win10x86_x64.html">Windows 10/11 MBR</a>
+		<a href="win10x86_x64_uefi.html">Windows 10/11 UEFI</a>
+	</div>
+	</li>
+	<li><a href="#" ontouchstart="mopen('m2')" onmouseover="mopen('m2')" onmouseout="mclosetime()">Server</a>
+	    <div id="m2" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="server2008.html">Server 2008/R2</a>
+        <a href="server2012.html">Server 2012</a>
+		<a href="server2012r2.html">Server 2012 R2</a>
+		<a href="server2016.html">Server 2016</a>
+		<a href="server2019.html">Server 2019</a>
+		<a href="sbs2008.html">SBS 2008</a>
+		<a href="sbs2011.html">SBS 2011</a>
+		<a href="whs2011.html">WHS 2011</a>
+        </div>
+	</li>	
+	<li><a href="#" ontouchstart="mopen('m3')" onmouseover="mopen('m3')" onmouseout="mclosetime()">Office</a>
+	    <div id="m3" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="office2010.html">2010</a>
+        <a href="office2013.html">2013</a>
+        <a href="office2016.html">2016</a>
+        </div>
+	</li>	
+	<li><a href="services.html" ontouchstart="mopen('m4')" onmouseover="mopen('m4')" onmouseout="mclosetime()">Services</a>
+	    <div id="m4" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="win7services.html">Windows 7</a>
+        <a href="win8services.html">Windows 8</a>
+        <a href="win8.1services.html">Windows 8.1</a>
+        <a href="win10services.html">Windows 10/11</a>
+        </div>
+	</li>
+	<li><a href="tutorial.html">Tutorial</a></li>
+    <li><a href="contact.html" ontouchstart="mopen('m5')" onmouseover="mopen('m5')" onmouseout="mclosetime()">Contact</a>
+	<div id="m5" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+	<a href="termsandconditions.html">EULA</a>
+	<a href="faqs.html">FAQs</a>
+	</div>
+	</li>
+</ul>
+<div style="clear:both"></div>
+</div>
+<div class="contentTitle"><h1>Windows 10 Service Configuration</h1></div>
+<div class="contentText">
+<p>Here, on this page, you can configure each service that is found on a fresh installation of Windows 10. This can be useful for disabling services that are not needed, therefore, making a marginal performance increase, enabling certain services that you require, and automate the process of configuring multiple services at once.</p>
+<p>&nbsp;</p>
+<p>If you want to cut down the overhead of what is running in the background and speed up Windows 10 some, then only disable the services you do not use. If you disable a service that you need or use, then it could actually lower your computer's performance. The Services apply to all users on the computer.</p>
+<p>&nbsp;</p>
+<h3>WARNING!</h3>
+<p>&nbsp;</p>
+<p>It is highly recommended that you create a restore point before making changes to the services. This way if you make a mistake that cripples your computer, you can do a System Restore using the restore point to undo the changes.</p>
+<p>&nbsp;</p>
+<p>Adjusting service settings requires you to have a deep understanding of what the service is for, what it affects, and what your needs are. If you don't fully understand all of this, then playing with services can really mess up your Windows installation, and possibly your day.</p>
+<p>&nbsp;</p>
+<p>If you disabled the wrong service and lost access to the computer, then try booting into Safe Mode from Advanced Boot Options to change the service back.</p>
+<p>&nbsp;</p>
+<h3>Customizing Services</h3>
+<p>&nbsp;</p>
+<p>The table below will show you the Display Name (as seen in services.msc), Service Name (as seen by the system and command prompt), the Default setting used in Windows 10 and the customization for each service.</p>
+<p>&nbsp;</p>
+<table>
+<tr>
+	<td><b>Option</b></td>
+	<td><b>Description</b></td>
+</tr>
+<tr>
+	<td>Auto</td>
+	<td>Specifies a service that automatically starts each time the computer is restarted and runs even if no one logs on to the computer.</td>
+</tr>
+<tr>
+	<td>Delayed-auto</td>
+	<td>Specifies a service that starts automatically a short time after other auto services are started.</td>
+</tr>
+<tr>
+	<td>Demand</td>
+	<td>Specifies a service that must be started manually.</td>
+</tr>
+<tr>
+	<td>Disabled</td>
+	<td>Specifies a service that cannot be started.</td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Installation Notes</h1>
+<form action="none">
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Location:</td>
+	<td><input type="text" id="Location" onkeyup="update();" tabindex="1"/></td>
+</tr>
+<tr>
+	<td width="27%">Notes:</td>
+	<td><textarea id="Comments" cols="50" rows="5" onkeyup="update();" tabindex="2">Enter your comments here...</textarea></td>
+</tr>
+<tr>
+	<td width="27%">Architecture:</td>
+	<td><select id="Arch" onkeyup="update();" tabindex="3">
+<option value="32" selected="selected">x86</option>
+<option value="64">x64</option>
+</select></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<table class="tableizer-table">
+<tr class="tableizer-firstrow">
+<th>Display Name</th>
+<th>Service Name</th>
+<th>Startup Type</th>
+<th>Customized</th>
+</tr>
+<tr>
+	<td>ActiveX Installer</td>
+	<td>AxInstSV</td>
+	<td>Manual</td>
+		<td>
+			<select id="AxInstSV" onkeyup="update();" tabindex="4">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+	<td>AllJoyn Router Service</td>
+	<td>AJRouter</td>
+	<td>Manual</td>
+		<td>
+			<select id="AJRouter" onkeyup="update();" tabindex="5">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+	<td>App Readiness</td>
+	<td>AppReadiness</td>
+	<td>Manual</td>
+		<td>
+			<select id="AppReadiness" onkeyup="update();" tabindex="6">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr>
+<td>Application Identity</td>
+<td>AppIDSvc</td>
+<td>Manual</td>
+<td>
+			<select id="AppIDSvc" onkeyup="update();" tabindex="7">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Application Information</td>
+<td>Appinfo</td>
+<td>Manual</td>
+<td>
+			<select id="Appinfo" onkeyup="update();" tabindex="8">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Application Layer Gateway Service</td>
+<td>ALG</td>
+<td>Manual</td>
+<td>
+			<select id="ALG" onkeyup="update();" tabindex="9">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Application Management</td>
+<td>AppMgmt</td>
+<td>Manual</td>
+<td>
+			<select id="AppMgmt" onkeyup="update();" tabindex="10">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>AppX Deployment Service (AppXSVC)</td>
+<td>AppXSvc</td>
+<td>Manual</td>
+<td>
+			<select id="AppXSvc" onkeyup="update();" tabindex="11">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Background Intelligent Transfer Service</td>
+<td>BITS</td>
+<td>Automatic Delayed</td>
+<td>
+			<select id="BITS" onkeyup="update();" tabindex="12">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Background Tasks Infrastructure Service</td>
+<td>BrokerInfrastructure</td>
+<td>Automatic</td>
+<td>
+			<select id="BrokerInfrastructure" onkeyup="update();" tabindex="13">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Base Filtering Engine</td>
+<td>BFE</td>
+<td>Automatic</td>
+<td>
+			<select id="BFE" onkeyup="update();" tabindex="14">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>BitLocker Drive Encryption Service</td>
+<td>BDESVC</td>
+<td>Manual</td>
+<td>
+			<select id="BDESVC" onkeyup="update();" tabindex="15">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Block Level Backup Engine Service</td>
+<td>wbengine</td>
+<td>Manual</td>
+<td>
+			<select id="wbengine" onkeyup="update();" tabindex="16">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Bluetooth Handsfree Service</td>
+<td>BthHFSrv</td>
+<td>Manual</td>
+<td>
+			<select id="BthHFSrv" onkeyup="update();" tabindex="17">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Bluetooth Support Service</td>
+<td>bthserv</td>
+<td>Manual</td>
+<td>
+			<select id="bthserv" onkeyup="update();" tabindex="18">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>BranchCache</td>
+<td>PeerDistSvc</td>
+<td>Manual</td>
+<td>
+			<select id="PeerDistSvc" onkeyup="update();" tabindex="19">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>CDPSvc</td>
+<td>CDPSvc</td>
+<td>Manual</td>
+<td>
+			<select id="CDPSvc" onkeyup="update();" tabindex="20">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Certificate Propagation</td>
+<td>CertPropSvc</td>
+<td>Manual</td>
+<td>
+			<select id="CertPropSvc" onkeyup="update();" tabindex="21">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Client License Service</td>
+<td>ClipSVC</td>
+<td>Manual</td>
+<td>
+			<select id="ClipSVC" onkeyup="update();" tabindex="22">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>CNG Key Isolation</td>
+<td>KeyIso</td>
+<td>Manual</td>
+<td>
+			<select id="KeyIso" onkeyup="update();" tabindex="23">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>COM+ Event System</td>
+<td>EventSystem</td>
+<td>Automatic</td>
+<td>
+			<select id="EventSystem" onkeyup="update();" tabindex="24">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>COM+ System Application</td>
+<td>COMSysApp</td>
+<td>Manual</td>
+<td>
+			<select id="COMSysApp" onkeyup="update();" tabindex="25">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Computer Browser</td>
+<td>Browser</td>
+<td>Manual</td>
+<td>
+			<select id="Browser" onkeyup="update();" tabindex="26">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>CoreMessaging</td>
+<td>CoreMessagingRegistrar</td>
+<td>Automatic</td>
+<td>
+			<select id="CoreMessagingRegistrar" onkeyup="update();" tabindex="27">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Credential Manager</td>
+<td>VaultSvc</td>
+<td>Manual</td>
+<td>
+			<select id="VaultSvc" onkeyup="update();" tabindex="28">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Cryptographic Services</td>
+<td>CryptSvc</td>
+<td>Automatic</td>
+<td>
+			<select id="CryptSvc" onkeyup="update();" tabindex="29">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Data Sharing Service</td>
+<td>DsSvc</td>
+<td>Manual</td>
+<td>
+			<select id="DsSvc" onkeyup="update();" tabindex="30">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>DataCollectionPublishingService</td>
+<td>DcpSvc</td>
+<td>Manual</td>
+<td>
+			<select id="DcpSvc" onkeyup="update();" tabindex="31">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>DCOM Server Process Launcher</td>
+<td>DcomLaunch</td>
+<td>Automatic</td>
+<td>
+			<select id="DcomLaunch" onkeyup="update();" tabindex="32">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Delivery Optimization</td>
+<td>DoSvc</td>
+<td>Automatic (Delayed Start)</td>
+<td>
+			<select id="DoSvc" onkeyup="update();" tabindex="33">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Device Association Service</td>
+<td>DeviceAssociationService</td>
+<td>Manual</td>
+<td>
+			<select id="DeviceAssociationService" onkeyup="update();" tabindex="34">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Device Install Service</td>
+<td>DeviceInstall</td>
+<td>Manual</td>
+<td>
+			<select id="DeviceInstall" onkeyup="update();" tabindex="35">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Device Management Enrollment Service</td>
+<td>DmEnrollmentSvc</td>
+<td>Manual</td>
+<td>
+			<select id="DmEnrollmentSvc" onkeyup="update();" tabindex="36">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Device Setup Manager</td>
+<td>DsmSvc</td>
+<td>Manual</td>
+<td>
+			<select id="DsmSvc" onkeyup="update();" tabindex="37">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>DevQuery Background Discovery Broker</td>
+<td>DevQueryBroker</td>
+<td>Manual</td>
+<td>
+			<select id="DevQueryBroker" onkeyup="update();" tabindex="38">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>DHCP Client</td>
+<td>Dhcp</td>
+<td>Automatic</td>
+<td>
+			<select id="Dhcp" onkeyup="update();" tabindex="39">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Diagnostic Policy Service</td>
+<td>DPS</td>
+<td>Automatic</td>
+<td>
+			<select id="DPS" onkeyup="update();" tabindex="40">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Diagnostic Service Host</td>
+<td>WdiServiceHost</td>
+<td>Manual</td>
+<td>
+			<select id="WdiServiceHost" onkeyup="update();" tabindex="41">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Diagnostic System Host</td>
+<td>WdiSystemHost</td>
+<td>Manual</td>
+<td>
+			<select id="WdiSystemHost" onkeyup="update();" tabindex="42">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Diagnostics Tracking Service</td>
+<td>DiagTrack</td>
+<td>Automatic</td>
+<td>
+			<select id="DiagTrack" onkeyup="update();" tabindex="43">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Distributed Link Tracking Client</td>
+<td>TrkWks</td>
+<td>Automatic</td>
+<td>
+			<select id="TrkWks" onkeyup="update();" tabindex="44">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Distributed Transaction Coordinator</td>
+<td>MSDTC</td>
+<td>Manual</td>
+<td>
+			<select id="MSDTC" onkeyup="update();" tabindex="45">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>dmwappushsvc</td>
+<td>dmwappushsvc</td>
+<td>Automatic</td>
+<td>
+			<select id="dmwappushsvc" onkeyup="update();" tabindex="46">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>DNS Client</td>
+<td>Dnscache</td>
+<td>Automatic</td>
+<td>
+			<select id="Dnscache" onkeyup="update();" tabindex="47">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Downloaded Maps Manager</td>
+<td>MapsBroker</td>
+<td>Automatic</td>
+<td>
+			<select id="MapsBroker" onkeyup="update();" tabindex="48">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>embeddedmode</td>
+<td>embeddedmode</td>
+<td>Manual</td>
+<td>
+			<select id="embeddedmode" onkeyup="update();" tabindex="49">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Encrypting File System (EFS)</td>
+<td>EFS</td>
+<td>Manual</td>
+<td>
+			<select id="EFS" onkeyup="update();" tabindex="50">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Enterprise App Management Service</td>
+<td>EntAppSvc</td>
+<td>Manual</td>
+<td>
+			<select id="EntAppSvc" onkeyup="update();" tabindex="51">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Extensible Authentication Protocol</td>
+<td>EapHost</td>
+<td>Manual</td>
+<td>
+			<select id="EapHost" onkeyup="update();" tabindex="52">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Family Safety</td>
+<td>WPCSvc</td>
+<td>Manual</td>
+<td>
+			<select id="WPCSvc" onkeyup="update();" tabindex="53">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Fax</td>
+<td>Fax</td>
+<td>Manual</td>
+<td>
+			<select id="Fax" onkeyup="update();" tabindex="54">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>File History Service</td>
+<td>fhsvc</td>
+<td>Manual</td>
+<td>
+			<select id="fhsvc" onkeyup="update();" tabindex="55">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Function Discovery Provider Host</td>
+<td>fdPHost</td>
+<td>Manual</td>
+<td>
+			<select id="fdPHost" onkeyup="update();" tabindex="56">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Function Discovery Resource Publication</td>
+<td>FDResPub</td>
+<td>Manual</td>
+<td>
+			<select id="FDResPub" onkeyup="update();" tabindex="57">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Geolocation Service</td>
+<td>lfsvc</td>
+<td>Manual</td>
+<td>
+			<select id="lfsvc" onkeyup="update();" tabindex="58">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Group Policy Client</td>
+<td>gpsvc</td>
+<td>Automatic</td>
+<td>
+			<select id="gpsvc" onkeyup="update();" tabindex="59">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>HomeGroup Listener</td>
+<td>HomeGroupListener</td>
+<td>Manual</td>
+<td>
+			<select id="HomeGroupListener" onkeyup="update();" tabindex="60">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>HomeGroup Provider</td>
+<td>HomeGroupProvider</td>
+<td>Manual</td>
+<td>
+			<select id="HomeGroupProvider" onkeyup="update();" tabindex="61">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Human Interface Device Service</td>
+<td>hidserv</td>
+<td>Manual</td>
+<td>
+			<select id="hidserv" onkeyup="update();" tabindex="62">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Hyper-V Data Exchange Service</td>
+<td>vmickvpexchange</td>
+<td>Manual</td>
+<td>
+			<select id="vmickvpexchange" onkeyup="update();" tabindex="63">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Hyper-V Guest Service Interface</td>
+<td>vmicguestinterface</td>
+<td>Manual</td>
+<td>
+			<select id="vmicguestinterface" onkeyup="update();" tabindex="64">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Hyper-V Guest Shutdown Service</td>
+<td>vmicshutdown</td>
+<td>Manual</td>
+<td>
+			<select id="vmicshutdown" onkeyup="update();" tabindex="65">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Hyper-V Heartbeat Service</td>
+<td>vmicheartbeat</td>
+<td>Manual</td>
+<td>
+			<select id="vmicheartbeat" onkeyup="update();" tabindex="66">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Hyper-V Remote Desktop Virtualization Service</td>
+<td>vmicrdv</td>
+<td>Manual</td>
+<td>
+			<select id="vmicrdv" onkeyup="update();" tabindex="67">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Hyper-V Time Synchronization Service</td>
+<td>vmictimesync</td>
+<td>Manual</td>
+<td>
+			<select id="vmictimesync" onkeyup="update();" tabindex="68">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Hyper-V VM Session Service</td>
+<td>vmicvmsession</td>
+<td>Manual</td>
+<td>
+			<select id="vmicvmsession" onkeyup="update();" tabindex="69">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Hyper-V Volume Shadow Copy Requestor</td>
+<td>vmicvss</td>
+<td>Manual</td>
+<td>
+			<select id="vmicvss" onkeyup="update();" tabindex="70">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>IKE and AuthIP IPsec Keying Modules</td>
+<td>IKEEXT</td>
+<td>Manual</td>
+<td>
+			<select id="IKEEXT" onkeyup="update();" tabindex="71">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Interactive Services Detection</td>
+<td>UI0Detect</td>
+<td>Manual</td>
+<td>
+			<select id="UI0Detect" onkeyup="update();" tabindex="72">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Internet Connection Sharing (ICS)</td>
+<td>SharedAccess</td>
+<td>Manual</td>
+<td>
+			<select id="SharedAccess" onkeyup="update();" tabindex="73">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Internet Explorer ETW Collector Service</td>
+<td>IEEtwCollectorService</td>
+<td>Manual</td>
+<td>
+			<select id="IEEtwCollectorService" onkeyup="update();" tabindex="74">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>IP Helper</td>
+<td>iphlpsvc</td>
+<td>Automatic</td>
+<td>
+			<select id="iphlpsvc" onkeyup="update();" tabindex="75">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>IPsec Policy Agent</td>
+<td>PolicyAgent</td>
+<td>Manual</td>
+<td>
+			<select id="PolicyAgent" onkeyup="update();" tabindex="76">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>KtmRm for Distributed Transaction Coordinator</td>
+<td>KtmRm</td>
+<td>Manual</td>
+<td>
+			<select id="KtmRm" onkeyup="update();" tabindex="77">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Link-Layer Topology Discovery Mapper</td>
+<td>lltdsvc</td>
+<td>Manual</td>
+<td>
+			<select id="lltdsvc" onkeyup="update();" tabindex="78">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Local Session Manager</td>
+<td>LSM</td>
+<td>Automatic</td>
+<td>
+			<select id="LSM" onkeyup="update();" tabindex="79">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Microsoft Diagnostics Hub Standard Collector Service</td>
+<td>diagnosticshub.standardcollector.service</td>
+<td>Manual</td>
+<td>
+			<select id="diagnosticshubstandardcollectorservice" onkeyup="update();" tabindex="80">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Microsoft Account Sign-in Assistant</td>
+<td>wlidsvc</td>
+<td>Manual</td>
+<td>
+			<select id="wlidsvc" onkeyup="update();" tabindex="81">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Microsoft iSCSI Initiator Service</td>
+<td>MSiSCSI</td>
+<td>Manual</td>
+<td>
+			<select id="MSiSCSI" onkeyup="update();" tabindex="82">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Microsoft Passport</td>
+<td>NgcSvc</td>
+<td>Manual</td>
+<td>
+			<select id="NgcSvc" onkeyup="update();" tabindex="83">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Microsoft Passport Container</td>
+<td>NgcCtnrSvc</td>
+<td>Manual</td>
+<td>
+			<select id="NgcCtnrSvc" onkeyup="update();" tabindex="84">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Microsoft Software Shadow Copy Provider</td>
+<td>swprv</td>
+<td>Manual</td>
+<td>
+			<select id="swprv" onkeyup="update();" tabindex="85">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Microsoft Storage Spaces SMP</td>
+<td>smphost</td>
+<td>Manual</td>
+<td>
+			<select id="smphost" onkeyup="update();" tabindex="86">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Microsoft Windows SMS Router Service</td>
+<td>SmsRouter</td>
+<td>Manual</td>
+<td>
+			<select id="SmsRouter" onkeyup="update();" tabindex="87">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Net.Tcp Port Sharing Service</td>
+<td>NetTcpPortSharing</td>
+<td>Disabled</td>
+<td>
+			<select id="NetTcpPortSharing" onkeyup="update();" tabindex="88">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Netlogon</td>
+<td>Netlogon</td>
+<td>Manual</td>
+<td>
+			<select id="Netlogon" onkeyup="update();" tabindex="89">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Network Connected Devices Auto-Setup</td>
+<td>NcdAutoSetup</td>
+<td>Manual</td>
+<td>
+			<select id="NcdAutoSetup" onkeyup="update();" tabindex="90">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Network Connection Broker</td>
+<td>NcbService</td>
+<td>Manual</td>
+<td>
+			<select id="NcbService" onkeyup="update();" tabindex="91">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Network Connections</td>
+<td>Netman</td>
+<td>Manual</td>
+<td>
+			<select id="Netman" onkeyup="update();" tabindex="92">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Network Connectivity Assistant</td>
+<td>NcaSvc</td>
+<td>Manual</td>
+<td>
+			<select id="NcaSvc" onkeyup="update();" tabindex="93">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Network List Service</td>
+<td>netprofm</td>
+<td>Manual</td>
+<td>
+			<select id="netprofm" onkeyup="update();" tabindex="94">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Network Location Awareness</td>
+<td>NlaSvc</td>
+<td>Automatic</td>
+<td>
+			<select id="NlaSvc" onkeyup="update();" tabindex="95">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Network Setup Service</td>
+<td>NetSetupSvc</td>
+<td>Manual</td>
+<td>
+			<select id="NetSetupSvc" onkeyup="update();" tabindex="96">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Network Store Interface Service</td>
+<td>nsi</td>
+<td>Automatic</td>
+<td>
+			<select id="nsi" onkeyup="update();" tabindex="97">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Offline Files</td>
+<td>CscService</td>
+<td>Manual</td>
+<td>
+			<select id="CscService" onkeyup="update();" tabindex="98">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Optimize drives</td>
+<td>defragsvc</td>
+<td>Manual</td>
+<td>
+			<select id="defragsvc" onkeyup="update();" tabindex="99">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Peer Name Resolution Protocol</td>
+<td>PNRPsvc</td>
+<td>Manual</td>
+<td>
+			<select id="PNRPsvc" onkeyup="update();" tabindex="100">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Peer Networking Grouping</td>
+<td>p2psvc</td>
+<td>Manual</td>
+<td>
+			<select id="p2psvc" onkeyup="update();" tabindex="101">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Peer Networking Identity Manager</td>
+<td>p2pimsvc</td>
+<td>Manual</td>
+<td>
+			<select id="p2pimsvc" onkeyup="update();" tabindex="102">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Performance Logs &amp; Alerts</td>
+<td>pla</td>
+<td>Manual</td>
+<td>
+			<select id="pla" onkeyup="update();" tabindex="103">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Plug and Play</td>
+<td>PlugPlay</td>
+<td>Manual</td>
+<td>
+			<select id="PlugPlay" onkeyup="update();" tabindex="104">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>PNRP Machine Name Publication Service</td>
+<td>PNRPAutoReg</td>
+<td>Manual</td>
+<td>
+			<select id="PNRPAutoReg" onkeyup="update();" tabindex="105">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Portable Device Enumerator Service</td>
+<td>WPDBusEnum</td>
+<td>Manual</td>
+<td>
+			<select id="WPDBusEnum" onkeyup="update();" tabindex="106">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Power</td>
+<td>Power</td>
+<td>Automatic</td>
+<td>
+			<select id="Power" onkeyup="update();" tabindex="107">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Print Spooler</td>
+<td>Spooler</td>
+<td>Automatic</td>
+<td>
+			<select id="Spooler" onkeyup="update();" tabindex="108">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Printer Extensions and Notifications</td>
+<td>PrintNotify</td>
+<td>Manual</td>
+<td>
+			<select id="PrintNotify" onkeyup="update();" tabindex="109">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Problem Reports and Solutions Control Panel Support</td>
+<td>wercplsupport</td>
+<td>Manual</td>
+<td>
+			<select id="wercplsupport" onkeyup="update();" tabindex="110">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Program Compatibility Assistant Service</td>
+<td>PcaSvc</td>
+<td>Manual</td>
+<td>
+			<select id="PcaSvc" onkeyup="update();" tabindex="111">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Quality Windows Audio Video Experience</td>
+<td>QWAVE</td>
+<td>Manual</td>
+<td>
+			<select id="QWAVE" onkeyup="update();" tabindex="112">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Remote Access Auto Connection Manager</td>
+<td>RasAuto</td>
+<td>Manual</td>
+<td>
+			<select id="RasAuto" onkeyup="update();" tabindex="113">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Remote Access Connection Manager</td>
+<td>RasMan</td>
+<td>Manual</td>
+<td>
+			<select id="RasMan" onkeyup="update();" tabindex="114">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Remote Desktop Configuration</td>
+<td>SessionEnv</td>
+<td>Manual</td>
+<td>
+			<select id="SessionEnv" onkeyup="update();" tabindex="115">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Remote Desktop Services</td>
+<td>TermService</td>
+<td>Manual</td>
+<td>
+			<select id="TermService" onkeyup="update();" tabindex="116">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Remote Desktop Services UserMode Port Redirector</td>
+<td>UmRdpService</td>
+<td>Manual</td>
+<td>
+			<select id="UmRdpService" onkeyup="update();" tabindex="117">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Remote Procedure Call (RPC)</td>
+<td>RpcSs</td>
+<td>Automatic</td>
+<td>
+			<select id="RpcSs" onkeyup="update();" tabindex="118">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Remote Procedure Call (RPC) Locator</td>
+<td>RpcLocator</td>
+<td>Manual</td>
+<td>
+			<select id="RpcLocator" onkeyup="update();" tabindex="119">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Remote Registry</td>
+<td>RemoteRegistry</td>
+<td>Disabled</td>
+<td>
+			<select id="RemoteRegistry" onkeyup="update();" tabindex="120">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Retail Demo Service</td>
+<td>RetailDemo</td>
+<td>Manual</td>
+<td>
+			<select id="RetailDemo" onkeyup="update();" tabindex="121">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Routing and Remote Access</td>
+<td>RemoteAccess</td>
+<td>Disabled</td>
+<td>
+			<select id="RemoteAccess" onkeyup="update();" tabindex="122">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>RPC Endpoint Mapper</td>
+<td>RpcEptMapper</td>
+<td>Automatic</td>
+<td>
+			<select id="RpcEptMapper" onkeyup="update();" tabindex="123">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Secondary Logon</td>
+<td>seclogon</td>
+<td>Manual</td>
+<td>
+			<select id="seclogon" onkeyup="update();" tabindex="124">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Secure Socket Tunneling Protocol Service</td>
+<td>SstpSvc</td>
+<td>Manual</td>
+<td>
+			<select id="SstpSvc" onkeyup="update();" tabindex="125">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Security Accounts Manager</td>
+<td>SamSs</td>
+<td>Automatic</td>
+<td>
+			<select id="SamSs" onkeyup="update();" tabindex="126">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Security Center</td>
+<td>wscsvc</td>
+<td>Automatic (Delayed Start)</td>
+<td>
+			<select id="wscsvc" onkeyup="update();" tabindex="127">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Sensor Data Service</td>
+<td>SensorDataService</td>
+<td>Manual</td>
+<td>
+			<select id="SensorDataService" onkeyup="update();" tabindex="128">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Sensor Monitoring Service</td>
+<td>SensrSvc</td>
+<td>Manual</td>
+<td>
+			<select id="SensrSvc" onkeyup="update();" tabindex="129">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Sensor Service</td>
+<td>SensorService</td>
+<td>Manual</td>
+<td>
+			<select id="SensorService" onkeyup="update();" tabindex="130">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Server</td>
+<td>LanmanServer</td>
+<td>Automatic</td>
+<td>
+			<select id="LanmanServer" onkeyup="update();" tabindex="131">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Shell Hardware Detection</td>
+<td>ShellHWDetection</td>
+<td>Automatic</td>
+<td>
+			<select id="ShellHWDetection" onkeyup="update();" tabindex="132">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Smart Card</td>
+<td>SCardSvr</td>
+<td>Disabled</td>
+<td>
+			<select id="SCardSvr" onkeyup="update();" tabindex="133">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Smart Card Device Enumeration Service</td>
+<td>ScDeviceEnum</td>
+<td>Manual</td>
+<td>
+			<select id="ScDeviceEnum" onkeyup="update();" tabindex="134">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Smart Card Removal Policy</td>
+<td>SCPolicySvc</td>
+<td>Manual</td>
+<td>
+			<select id="SCPolicySvc" onkeyup="update();" tabindex="135">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>SNMP Trap</td>
+<td>SNMPTRAP</td>
+<td>Manual</td>
+<td>
+			<select id="SNMPTRAP" onkeyup="update();" tabindex="136">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Software Protection</td>
+<td>sppsvc</td>
+<td>Automatic (Delayed Start)</td>
+<td>
+			<select id="sppsvc" onkeyup="update();" tabindex="137">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Spot Verifier</td>
+<td>svsvc</td>
+<td>Manual</td>
+<td>
+			<select id="svsvc" onkeyup="update();" tabindex="138">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>SSDP Discovery</td>
+<td>SSDPSRV</td>
+<td>Manual</td>
+<td>
+			<select id="SSDPSRV" onkeyup="update();" tabindex="139">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>State Repository Service</td>
+<td>StateRepository</td>
+<td>Manual</td>
+<td>
+			<select id="StateRepository" onkeyup="update();" tabindex="140">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Still Image Acquisition Events</td>
+<td>WiaRpc</td>
+<td>Manual</td>
+<td>
+			<select id="WiaRpc" onkeyup="update();" tabindex="141">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Storage Service</td>
+<td>StorSvc</td>
+<td>Manual</td>
+<td>
+			<select id="StorSvc" onkeyup="update();" tabindex="142">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Superfetch</td>
+<td>SysMain</td>
+<td>Automatic</td>
+<td>
+			<select id="SysMain" onkeyup="update();" tabindex="143">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>System Event Notification Service</td>
+<td>SENS</td>
+<td>Automatic</td>
+<td>
+			<select id="SENS" onkeyup="update();" tabindex="144">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>System Events Broker</td>
+<td>SystemEventsBroker</td>
+<td>Automatic</td>
+<td>
+			<select id="SystemEventsBroker" onkeyup="update();" tabindex="145">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Task Scheduler</td>
+<td>Schedule</td>
+<td>Automatic</td>
+<td>
+			<select id="Schedule" onkeyup="update();" tabindex="146">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>TCP/IP NetBIOS Helper</td>
+<td>lmhosts</td>
+<td>Manual</td>
+<td>
+			<select id="lmhosts" onkeyup="update();" tabindex="147">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Telephony</td>
+<td>TapiSrv</td>
+<td>Manual</td>
+<td>
+			<select id="TapiSrv" onkeyup="update();" tabindex="148">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Themes</td>
+<td>Themes</td>
+<td>Automatic</td>
+<td>
+			<select id="Themes" onkeyup="update();" tabindex="149">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Tile Data model server</td>
+<td>tiledatamodelsvc</td>
+<td>Automatic</td>
+<td>
+			<select id="tiledatamodelsvc" onkeyup="update();" tabindex="150">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Time Broker</td>
+<td>TimeBroker</td>
+<td>Manual</td>
+<td>
+			<select id="TimeBroker" onkeyup="update();" tabindex="151">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Touch Keyboard and Handwriting Panel Service</td>
+<td>TabletInputService</td>
+<td>Manual</td>
+<td>
+			<select id="TabletInputService" onkeyup="update();" tabindex="152">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Update Orchestrator Service</td>
+<td>UsoSvc</td>
+<td>Manual</td>
+<td>
+			<select id="UsoSvc" onkeyup="update();" tabindex="153">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>UPnP Device Host</td>
+<td>upnphost</td>
+<td>Manual</td>
+<td>
+			<select id="upnphost" onkeyup="update();" tabindex="154">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>User Manager</td>
+<td>UserManager</td>
+<td>Automatic</td>
+<td>
+			<select id="UserManager" onkeyup="update();" tabindex="155">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>User Profile Service</td>
+<td>ProfSvc</td>
+<td>Automatic</td>
+<td>
+			<select id="ProfSvc" onkeyup="update();" tabindex="156">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Virtual Disk</td>
+<td>vds</td>
+<td>Manual</td>
+<td>
+			<select id="vds" onkeyup="update();" tabindex="157">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Volume Shadow Copy</td>
+<td>VSS</td>
+<td>Manual</td>
+<td>
+			<select id="VSS" onkeyup="update();" tabindex="158">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>WalletService</td>
+<td>WalletService</td>
+<td>Manual</td>
+<td>
+			<select id="WalletService" onkeyup="update();" tabindex="159">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>WebClient</td>
+<td>WebClient</td>
+<td>Manual</td>
+<td>
+			<select id="WebClient" onkeyup="update();" tabindex="160">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Audio</td>
+<td>AudioSrv</td>
+<td>Automatic</td>
+<td>
+			<select id="AudioSrv" onkeyup="update();" tabindex="161">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Audio Endpoint Builder</td>
+<td>AudioEndpointBuilder</td>
+<td>Automatic</td>
+<td>
+			<select id="AudioEndpointBuilder" onkeyup="update();" tabindex="162">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Backup</td>
+<td>SDRSVC</td>
+<td>Manual</td>
+<td>
+			<select id="SDRSVC" onkeyup="update();" tabindex="163">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Biometric Service</td>
+<td>WbioSrvc</td>
+<td>Manual</td>
+<td>
+			<select id="WbioSrvc" onkeyup="update();" tabindex="164">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Color System</td>
+<td>WcsPlugInService</td>
+<td>Manual</td>
+<td>
+			<select id="WcsPlugInService" onkeyup="update();" tabindex="165">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Connect Now - Config Registrar</td>
+<td>wcncsvc</td>
+<td>Manual</td>
+<td>
+			<select id="wcncsvc" onkeyup="update();" tabindex="166">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Connection Manager</td>
+<td>Wcmsvc</td>
+<td>Automatic</td>
+<td>
+			<select id="Wcmsvc" onkeyup="update();" tabindex="167">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Defender Network Inspection Service</td>
+<td>WdNisSvc</td>
+<td>Manual</td>
+<td>
+			<select id="WdNisSvc" onkeyup="update();" tabindex="168">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Defender Service</td>
+<td>WinDefend</td>
+<td>Automatic</td>
+<td>
+			<select id="WinDefend" onkeyup="update();" tabindex="169">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Driver Foundation - User-mode Driver Framework</td>
+<td>wudfsvc</td>
+<td>Manual</td>
+<td>
+			<select id="wudfsvc" onkeyup="update();" tabindex="170">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Encryption Provider Host Service</td>
+<td>WEPHOSTSVC</td>
+<td>Manual</td>
+<td>
+			<select id="WEPHOSTSVC" onkeyup="update();" tabindex="171">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Error Reporting Service</td>
+<td>WerSvc</td>
+<td>Manual</td>
+<td>
+			<select id="WerSvc" onkeyup="update();" tabindex="172">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Event Collector</td>
+<td>Wecsvc</td>
+<td>Manual</td>
+<td>
+			<select id="Wecsvc" onkeyup="update();" tabindex="173">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Event Log</td>
+<td>EventLog</td>
+<td>Automatic</td>
+<td>
+			<select id="EventLog" onkeyup="update();" tabindex="174">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Firewall</td>
+<td>MpsSvc</td>
+<td>Automatic</td>
+<td>
+			<select id="MpsSvc" onkeyup="update();" tabindex="175">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Font Cache Service</td>
+<td>FontCache</td>
+<td>Automatic</td>
+<td>
+			<select id="FontCache" onkeyup="update();" tabindex="176">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Image Acquisition (WIA)</td>
+<td>StiSvc</td>
+<td>Manual</td>
+<td>
+			<select id="StiSvc" onkeyup="update();" tabindex="177">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Installer</td>
+<td>msiserver</td>
+<td>Manual</td>
+<td>
+			<select id="msiserver" onkeyup="update();" tabindex="178">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows License Manager Service</td>
+<td>LicenseManager</td>
+<td>Manual</td>
+<td>
+			<select id="LicenseManager" onkeyup="update();" tabindex="179">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Management Instrumentation</td>
+<td>Winmgmt</td>
+<td>Automatic</td>
+<td>
+			<select id="Winmgmt" onkeyup="update();" tabindex="180">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled" selected="selected">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Media Player Network Sharing Service</td>
+<td>WMPNetworkSvc</td>
+<td>Manual</td>
+<td>
+			<select id="WMPNetworkSvc" onkeyup="update();" tabindex="181">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Mobile Hotspot Service</td>
+<td>icssvc</td>
+<td>Manual</td>
+<td>
+			<select id="icssvc" onkeyup="update();" tabindex="182">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Modules Installer</td>
+<td>TrustedInstaller</td>
+<td>Manual</td>
+<td>
+			<select id="TrustedInstaller" onkeyup="update();" tabindex="183">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Push Notifications Service</td>
+<td>WpnService</td>
+<td>Manual</td>
+<td>
+			<select id="WpnService" onkeyup="update();" tabindex="184">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Remote Management (WS-Management)</td>
+<td>WinRM</td>
+<td>Manual</td>
+<td>
+			<select id="WinRM" onkeyup="update();" tabindex="185">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Search</td>
+<td>WSearch</td>
+<td>Automatic (Delayed Start)</td>
+<td>
+			<select id="WSearch" onkeyup="update();" tabindex="186">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto" selected="selected">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Store Service (WSService)</td>
+<td>WSService</td>
+<td>Manual</td>
+<td>
+			<select id="WSService" onkeyup="update();" tabindex="187">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Windows Time</td>
+<td>W32Time</td>
+<td>Manual</td>
+<td>
+			<select id="W32Time" onkeyup="update();" tabindex="188">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Windows Update</td>
+<td>wuauserv</td>
+<td>Manual</td>
+<td>
+			<select id="wuauserv" onkeyup="update();" tabindex="189">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>WinHTTP Web Proxy Auto-Discovery Service</td>
+<td>WinHttpAutoProxySvc</td>
+<td>Manual</td>
+<td>
+			<select id="WinHttpAutoProxySvc" onkeyup="update();" tabindex="190">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Wired AutoConfig</td>
+<td>dot3svc</td>
+<td>Manual</td>
+<td>
+			<select id="dot3svc" onkeyup="update();" tabindex="191">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>WLAN AutoConfig</td>
+<td>Wlansvc</td>
+<td>Manual</td>
+<td>
+			<select id="Wlansvc" onkeyup="update();" tabindex="192">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>WMI Performance Adapter</td>
+<td>wmiApSrv</td>
+<td>Manual</td>
+<td>
+			<select id="wmiApSrv" onkeyup="update();" tabindex="193">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>Work Folders</td>
+<td>workfolderssvc</td>
+<td>Manual</td>
+<td>
+			<select id="workfolderssvc" onkeyup="update();" tabindex="194">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Workstation</td>
+<td>LanmanWorkstation</td>
+<td>Automatic</td>
+<td>
+			<select id="LanmanWorkstation" onkeyup="update();" tabindex="195">
+				<option value="auto" selected="selected">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+
+</tr>
+<tr>
+<td>WWAN AutoConfig</td>
+<td>WwanSvc</td>
+<td>Manual</td>
+<td>
+			<select id="WwanSvc" onkeyup="update();" tabindex="196">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>Xbox Live Auth Manager</td>
+<td>XblAuthManager</td>
+<td>Manual</td>
+<td>
+			<select id="XblAuthManager" onkeyup="update();" tabindex="197">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr>
+<td>Xbox Live Game Save</td>
+<td>XblGameSave</td>
+<td>Manual</td>
+<td>
+			<select id="XblGameSave" onkeyup="update();" tabindex="198">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+<tr style="background-color:#F5FAFF">
+<td>XboxNetApiSvc</td>
+<td>XboxNetApiSvc</td>
+<td>Manual</td>
+<td>
+			<select id="XboxNetApiSvc" onkeyup="update();" tabindex="199">
+				<option value="auto">Auto</option>
+				<option value="delayed-auto">Delayed-auto</option>
+				<option value="demand" selected="selected">Demand</option>
+				<option value="disabled">Disabled</option>
+			</select>
+		</td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<p><b>NOTE:</b> If you have UAC enabled, you may receive a "Access Denied" error message when you run the script. You must either disable UAC or run the script as administrator.</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Output</h1>
+<p>&nbsp;</p>
+<p>You may choose to create a batch file automatically by clicking "Download File" link below, or doing it the manual way.</p>
+<p>&nbsp;</p>
+<p>Ensure you select all the text below and copy to a word processor. Paste all the code and select "Save As...". Name the text file with the .bat extension. For example: <i>services.bat</i></p>
+<p>&nbsp;</p>
+<input type="button" value="Highlight All" onclick="javascript:this.form.codeToCopy.focus();this.form.codeToCopy.select();" tabindex="200"/> 
+<textarea id="ResultXml" name="codeToCopy" class="c1" readonly="readonly" rows="1" cols="1">
+</textarea>
+</form>
+<div id="generated">
+<a href="#" id="DownloadLink">Download File</a>
+</div>
+</div>
+<div class="contentText">
+<p>&nbsp;</p>
+<p>Don't forget to follow us on Facebook.</p>
+<p>&nbsp;</p>
+<a href="www.facebook.com/windowsafg/" target="_blank"><img src="images/facebookicon.png" width="50" height="50" border="0" alt=""/></a>
+</div>  
+</div>
+<div id="footer">Copyright &#169; 2012 - 2023 | 64532</div>
+
+</body>
+</html>

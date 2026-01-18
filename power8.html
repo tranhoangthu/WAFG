@@ -1,0 +1,675 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta name="description" content="Below are basic settings that can be configured during and after installation. What you type will automatically be updated in the Output area."/>
+<meta name="keywords" content="Windows Answer File Generator, windows answer file generator, windows afg, unattended install, windows unattended, answer file generator, windows 7 unattended install, windows 7 unattended, windows server unattended install, windows server unattended, WAFG, windows server 2008 unattended, windows server 2008 unattended install, windows 7 unattend, windows server 2008 unattened, windows server 2008 R2 unattended, unattend install, windows sim, Windows SIM, Windows System Image Manager, windows system image manager, SIM, windows 8 unattended install, windows 8 unattended, windows server 2012 unattended install, windows server 2012 unattended, whs 2011, windows home server 2011, whs 2011 unattended install, windows home server 2011 unattended install, office 2010, office 2010 unattended, office 2010 unattended install, office 2010 silent, office 2010 silent install, office 2013, office 2013 unattended, office 2013 unattended install, office 2013 silent, office 2013 silent install, generic installation key, generic installation keys, installation key, installation keys, client setup key, client setup keys, power plan configurator, power plan config, power plan, powercfg, power config, windows 10 unattended install, windows 10 unattended, windows 10 answer file, windows 10 autounattend, windows vista unattended install, windows vista unattended, windows vista answer file, windows vista autounattend,  windows xp unattended install, windows xp unattended, windows xp answer file, windows xp autounattend"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<link rel="stylesheet" type="text/css" href="scripts/styles.css"/>
+<script type="text/javascript" src="scripts/jquery.min.js"></script>
+<script type="text/javascript" src="scripts/power8.js"></script>
+<script type="text/javascript" src="scripts/menu.js"></script>
+<link rel="icon" type="image/png" href="images/favicon.gif"/>
+<title>Windows Answer File Generator</title>
+</head>
+<body>
+    <div id="page">
+        <div id="header">
+        	<div id="headerTitle">Windows Answer File Generator</div>
+            <div id="headerSubText">Inspired by Windows System Image Manager.</div>
+        </div>
+<div id="bar">
+<ul id="sddm">
+    <li><a href="index.html" ontouchstart="mopen('m6')" onmouseover="mopen('m6')" onmouseout="mclosetime()">Home</a>
+	<div id="m6" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="keys.html">Keys</a>
+		<a href="power7.html">Power Plan 7</a>
+		<a href="power8.html">Power Plan 8</a>
+		<a href="power10.html">Power Plan 10</a>
+	</div>
+	</li>
+    <li><a href="#" ontouchstart="mopen('m1')" onmouseover="mopen('m1')" onmouseout="mclosetime()">Desktop</a>
+	<div id="m1" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+		<a href="winxp.html">Windows XP</a>
+		<a href="winvista.html">Windows Vista</a>
+		<a href="win7x86_x64.html">Windows 7</a>
+		<a href="win8x86_x64.html">Windows 8 MBR</a>
+		<a href="win8x86_x64_uefi.html">Windows 8 UEFI</a>
+		<a href="win8.1x86_x64.html">Windows 8.1 MBR</a>
+		<a href="win8.1x86_x64_uefi.html">Windows 8.1 UEFI</a>
+		<a href="win10x86_x64.html">Windows 10/11 MBR</a>
+		<a href="win10x86_x64_uefi.html">Windows 10/11 UEFI</a>
+	</div>
+	</li>
+	<li><a href="#" ontouchstart="mopen('m2')" onmouseover="mopen('m2')" onmouseout="mclosetime()">Server</a>
+	    <div id="m2" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="server2008.html">Server 2008/R2</a>
+        <a href="server2012.html">Server 2012</a>
+		<a href="server2012r2.html">Server 2012 R2</a>
+		<a href="server2016.html">Server 2016</a>
+		<a href="server2019.html">Server 2019</a>
+		<a href="sbs2008.html">SBS 2008</a>
+		<a href="sbs2011.html">SBS 2011</a>
+		<a href="whs2011.html">WHS 2011</a>
+        </div>
+	</li>	
+	<li><a href="#" ontouchstart="mopen('m3')" onmouseover="mopen('m3')" onmouseout="mclosetime()">Office</a>
+	    <div id="m3" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="office2010.html">2010</a>
+        <a href="office2013.html">2013</a>
+        <a href="office2016.html">2016</a>
+        </div>
+	</li>	
+	<li><a href="services.html" ontouchstart="mopen('m4')" onmouseover="mopen('m4')" onmouseout="mclosetime()">Services</a>
+	    <div id="m4" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+        <a href="win7services.html">Windows 7</a>
+        <a href="win8services.html">Windows 8</a>
+        <a href="win8.1services.html">Windows 8.1</a>
+        <a href="win10services.html">Windows 10/11</a>
+        </div>
+	</li>
+	<li><a href="tutorial.html">Tutorial</a></li>
+    <li><a href="contact.html" ontouchstart="mopen('m5')" onmouseover="mopen('m5')" onmouseout="mclosetime()">Contact</a>
+	<div id="m5" ontouchstart="mcancelclosetime(10)" onmouseover="mcancelclosetime()" onmouseout="mclosetime()">
+	<a href="termsandconditions.html">EULA</a>
+	<a href="faqs.html">FAQs</a>
+	</div>
+	</li>
+</ul>
+<div style="clear:both"></div>
+</div>
+<div class="contentTitle"><h1>Windows 8 and 8.1 Power Plan Configuration</h1></div>
+<div class="contentText">
+<p>Below are basic settings that can be configured in the Control pannel &gt; Power Options &gt; Change plan settings &gt; Change advanced power options. This script will automate the process of configuring your power plan. What you type will automatically be updated in the "Output" area.</p>
+<p>&nbsp;</p>
+<p><b>Note:</b> If you are using a desktop and received 6 sequential error messages that say "The power scheme, subgroup, or setting does not exist" you can safely ignore these as they relate to battery levels and actions.</p>
+<p>&nbsp;</p>
+<h1 class="subHeading">Installation Notes</h1>
+<form action="none">
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td width="27%">Location:</td>
+	<td><input type="text" id="Location" onkeyup="update();" tabindex="1"/></td>
+</tr>
+<tr>
+	<td width="27%">Notes:</td>
+	<td><textarea id="Comments" cols="50" rows="5" onkeyup="update();" tabindex="2">Enter your comments here...</textarea></td>
+</tr>
+</table>
+<h1 class="subHeading">General Settings</h1>
+<p>&nbsp;</p>
+<table width="100%">
+<tr>
+	<td>Select power plan:</td>
+	<td></td>
+	<td><select id="Selectpowerplan" onkeyup="update();" tabindex="3">
+		<option value="381b4222-f694-41f0-9685-ff5bb260df2e" selected="selected">Balanced</option>
+		<option value="8c5e7fda-e8bf-4a96-9a85-a6e23a8c635c">High performance</option>
+		<option value="a1841308-3541-4fab-bc81-f71556f20b4a">Power Saver</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Disable Hibernate</td>
+	<td></td>
+	<td><select id="DisableHibernate" onkeyup="update();" tabindex="4">
+		<option value="off" selected="selected">Yes</option>
+		<option value="on">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td></td>
+	<td><b>On AC</b></td>
+	<td><b>On Battery</b></td>
+</tr>
+<tr>
+	<td>Require a password on wakeup:</td>
+	<td><select id="RequireapasswordonwakeupAC" onkeyup="update();" tabindex="5">
+		<option value="1">Yes</option>
+		<option value="0" selected="selected">No</option>
+	</select></td>
+	<td><select id="RequireapasswordonwakeupDC" onkeyup="update();" tabindex="6">
+		<option value="1">Yes</option>
+		<option value="0" selected="selected">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Turn off hard disk after:</td>
+	<td><select id="TurnoffharddiskAC" onkeyup="update();" tabindex="7">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+	<td><select id="TurnoffharddiskDC" onkeyup="update();" tabindex="8">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+</tr>
+<tr>
+	<td>JavaScript Timer Frequency:</td>
+	<td><select id="JavaScriptTimerFrequencyAC" onkeyup="update();" tabindex="9">
+		<option value="0">Maximum Power Savings</option>
+		<option value="1" selected="selected">Maximum Performance</option>
+	</select></td>
+	<td><select id="JavaScriptTimerFrequencyDC" onkeyup="update();" tabindex="10">
+		<option value="0">Maximum Power Savings</option>
+		<option value="1" selected="selected">Maximum Performance</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Desktop background settings; Slide show:</td>
+	<td><select id="SlideshowAC" onkeyup="update();" tabindex="11">
+		<option value="0" selected="selected">Available</option>
+		<option value="1">Paused</option>
+	</select></td>
+	<td><select id="SlideshowDC" onkeyup="update();" tabindex="12">
+		<option value="0" selected="selected">Available</option>
+		<option value="1">Paused</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Wireless Adapter Settings; Power Saving Mode:</td>
+	<td><select id="PowerSavingModeAC" onkeyup="update();" tabindex="13">
+		<option value="0" selected="selected">Maximum Performance</option>
+		<option value="1">Low Power Saving</option>
+		<option value="2">Medium Power Saving</option>
+		<option value="3">Maximum Power Saving</option>
+	</select></td>
+	<td><select id="PowerSavingModeDC" onkeyup="update();" tabindex="14">
+		<option value="0" selected="selected">Maximum Performance</option>
+		<option value="1">Low Power Saving</option>
+		<option value="2">Medium Power Saving</option>
+		<option value="3">Maximum Power Saving</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Sleep after:</td>
+	<td><select id="SleepafterAC" onkeyup="update();" tabindex="15">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+	<td><select id="SleepafterDC" onkeyup="update();" tabindex="16">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Allow hybrid sleep:</td>
+	<td><select id="hybridsleepAC" onkeyup="update();" tabindex="17">
+		<option value="0" selected="selected">Off</option>
+		<option value="1">On</option>
+	</select></td>
+	<td><select id="hybridsleepDC" onkeyup="update();" tabindex="18">
+		<option value="0" selected="selected">Off</option>
+		<option value="1">On</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Hibernate after:</td>
+	<td><select id="HibernateafterAC" onkeyup="update();" tabindex="19">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+	<td><select id="HibernateafterDC" onkeyup="update();" tabindex="20">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Allow wake timers:</td>
+	<td><select id="AllowwaketimersAC" onkeyup="update();" tabindex="21">
+		<option value="1" selected="selected">Yes</option>
+		<option value="0">No</option>
+	</select></td>
+	<td><select id="AllowwaketimersDC" onkeyup="update();" tabindex="22">
+		<option value="1" selected="selected">Yes</option>
+		<option value="0">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td>USB selective suspend setting:</td>
+	<td><select id="USBselectivesuspendsettingAC" onkeyup="update();" tabindex="23">
+		<option value="1" selected="selected">Yes</option>
+		<option value="0">No</option>
+	</select></td>
+	<td><select id="USBselectivesuspendsettingDC" onkeyup="update();" tabindex="24">
+		<option value="1" selected="selected">Yes</option>
+		<option value="0">No</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Lid close action:</td>
+	<td><select id="LidcloseactionAC" onkeyup="update();" tabindex="25">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+	<td><select id="LidcloseactionDC" onkeyup="update();" tabindex="26">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Power button action:</td>
+	<td><select id="PowerbuttonactionAC" onkeyup="update();" tabindex="27">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+	<td><select id="PowerbuttonactionDC" onkeyup="update();" tabindex="28">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Sleep button action:</td>
+	<td><select id="SleepbuttonactionAC" onkeyup="update();" tabindex="29">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+	<td><select id="SleepbuttonactionDC" onkeyup="update();" tabindex="30">
+		<option value="0">Do nothing</option>
+		<option value="1" selected="selected">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3">Shutdown</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Start menu power button:</td>
+	<td><select id="StartmenupowerbuttonAC" onkeyup="update();" tabindex="31">
+		<option value="0">Sleep</option>
+		<option value="1">Hibernate</option>
+		<option value="2" selected="selected">Shutdown</option>
+	</select></td>
+	<td><select id="StartmenupowerbuttonDC" onkeyup="update();" tabindex="32">
+		<option value="0">Sleep</option>
+		<option value="1">Hibernate</option>
+		<option value="2" selected="selected">Shutdown</option>
+	</select></td>
+</tr>
+<tr>
+	<td>PCI Express; Link State Power Management:</td>
+	<td><select id="LinkStatePowerAC" onkeyup="update();" tabindex="33">
+		<option value="0">Off</option>
+		<option value="1" selected="selected">Moderate power savings</option>
+		<option value="2">Maximum power savings</option>
+	</select></td>
+	<td><select id="LinkStatePowerDC" onkeyup="update();" tabindex="34">
+		<option value="0">Off</option>
+		<option value="1" selected="selected">Moderate power savings</option>
+		<option value="2">Maximum power savings</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Minimum processor state: (%)</td>
+	<td><input type="text" id="MinimumprocessorstateAC" value="1" maxlength="2" onkeyup="update();" tabindex="35"/></td>
+	<td><input type="text" id="MinimumprocessorstateDC" value="1" maxlength="2" onkeyup="update();" tabindex="36"/></td>
+</tr>
+<tr>
+	<td>Maximum processor state: (%)</td>
+	<td><input type="text" id="MaximumprocessorstateAC" value="100" maxlength="2" onkeyup="update();" tabindex="37"/></td>
+	<td><input type="text" id="MaximumprocessorstateDC" value="100" maxlength="2" onkeyup="update();" tabindex="38"/></td>
+</tr>
+<tr>
+	<td>System cooling policy:</td>
+	<td><select id="SystemcoolingpolicyAC" onkeyup="update();" tabindex="39">
+		<option value="0">Passive</option>
+		<option value="1" selected="selected">Active</option>
+	</select></td>
+	<td><select id="SystemcoolingpolicyDC" onkeyup="update();" tabindex="40">
+		<option value="0">Passive</option>
+		<option value="1" selected="selected">Active</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Dim display after:</td>
+	<td><select id="DimdisplayafterAC" onkeyup="update();" tabindex="41">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+	<td><select id="DimdisplayafterDC" onkeyup="update();" tabindex="42">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Turn off display after:</td>
+	<td><select id="TurnoffdisplayafterAC" onkeyup="update();" tabindex="43">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+	<td><select id="TurnoffdisplayafterDC" onkeyup="update();" tabindex="44">
+		<option value="0">Never</option>
+		<option value="60">1 minute</option>
+		<option value="120">2 minutes</option>
+		<option value="180">3 minutes</option>
+		<option value="240">4 minutes</option>
+		<option value="300">5 minutes</option>
+		<option value="600">10 minutes</option>
+		<option value="900">15 minutes</option>
+		<option value="1200">20 minutes</option>
+		<option value="1500">25 minutes</option>
+		<option value="1800">30 minutes</option>
+		<option value="2100">35 minutes</option>
+		<option value="2400">40 minutes</option>
+		<option value="2700">45 minutes</option>
+		<option value="3000">50 minutes</option>
+		<option value="3300">55 minutes</option>
+		<option value="3600">1 hour</option>
+		<option value="7200">2 hours</option>
+		<option value="10800">3 hours</option>
+		<option value="14400">4 hours</option>
+		<option value="18000">5 hours</option>
+		<option value="21600">6 hours</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Display brightness: (%)</td>
+	<td><input type="text" id="DisplaybrightnessAC" value="100" onkeyup="update();" tabindex="45"/></td>
+	<td><input type="text" id="DisplaybrightnessDC" value="75" onkeyup="update();" tabindex="46"/></td>
+</tr>
+<tr>
+	<td>Dimmed display brightness: (%)</td>
+	<td><input type="text" id="DimmeddisplaybrightnessAC" value="75" onkeyup="update();" tabindex="47"/></td>
+	<td><input type="text" id="DimmeddisplaybrightnessDC" value="50" onkeyup="update();" tabindex="48"/></td>
+</tr>
+<tr>
+	<td>When sharing media:</td>
+	<td><select id="WhensharingmediaAC" onkeyup="update();" tabindex="49">
+		<option value="0">Allow the computer to sleep</option>
+		<option value="1">Prevent idling to sleep</option>
+		<option value="2" selected="selected">Allow computer to enter Away Mode</option>
+	</select></td>
+	<td><select id="WhensharingmediaDC" onkeyup="update();" tabindex="50">
+		<option value="0">Allow the computer to sleep</option>
+		<option value="1">Prevent idling to sleep</option>
+		<option value="2" selected="selected">Allow computer to enter Away Mode</option>
+	</select></td>
+</tr>
+<tr>
+	<td>When playing video:</td>
+	<td><select id="WhenplayingvideoAC" onkeyup="update();" tabindex="51">
+		<option value="0">Optimize video quality</option>
+		<option value="1" selected="selected">Balanced</option>
+		<option value="2">Optimize power savings</option>
+	</select></td>
+	<td><select id="WhenplayingvideoDC" onkeyup="update();" tabindex="52">
+		<option value="0">Optimize video quality</option>
+		<option value="1" selected="selected">Balanced</option>
+		<option value="2">Optimize power savings</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Critical battery action:</td>
+	<td><select id="CriticalbatteryactionAC" onkeyup="update();" tabindex="53">
+		<option value="0">Do nothing</option>
+		<option value="1">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3" selected="selected">Shut down</option>
+	</select></td>
+	<td><select id="CriticalbatteryactionDC" onkeyup="update();" tabindex="54">
+		<option value="0">Do nothing</option>
+		<option value="1">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3" selected="selected">Shut down</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Critical battery level: (%)</td>
+	<td><input type="text" id="CriticalbatterylevelAC" value="7" maxlength="2" onkeyup="update();" tabindex="55"/></td>
+	<td><input type="text" id="CriticalbatterylevelDC" value="7" maxlength="2" onkeyup="update();" tabindex="56"/></td>
+</tr>
+<tr>
+	<td>Low battery level: (%)</td>
+	<td><input type="text" id="LowbatterylevelAC" value="10" maxlength="2" onkeyup="update();" tabindex="57"/></td>
+	<td><input type="text" id="LowbatterylevelDC" value="10" maxlength="2" onkeyup="update();" tabindex="58"/></td>
+</tr>
+<tr>
+	<td>Low battery action:</td>
+	<td><select id="LowbatteryactionAC" onkeyup="update();" tabindex="59">
+		<option value="0">Do nothing</option>
+		<option value="1">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3" selected="selected">Shut down</option>
+	</select></td>
+	<td><select id="LowbatteryactionDC" onkeyup="update();" tabindex="60">
+		<option value="0">Do nothing</option>
+		<option value="1">Sleep</option>
+		<option value="2">Hibernate</option>
+		<option value="3" selected="selected">Shut down</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Low battery notification:</td>
+	<td><select id="LowbatterynotificationAC" onkeyup="update();" tabindex="61">
+		<option value="0">Off</option>
+		<option value="1" selected="selected">On</option>
+	</select></td>
+	<td><select id="LowbatterynotificationDC" onkeyup="update();">
+		<option value="0">Off</option>
+		<option value="1" selected="selected">On</option>
+	</select></td>
+</tr>
+<tr>
+	<td>Reserve battery level:</td>
+	<td><input type="text" id="ReservebatterylevelAC" value="3" maxlength="2" onkeyup="update();" tabindex="62"/></td>
+	<td><input type="text" id="ReservebatterylevelDC" value="3" maxlength="2" onkeyup="update();" tabindex="63"/></td>
+</tr>
+</table>
+<p>&nbsp;</p>
+<h1 class="subHeading">Output</h1>
+<p>&nbsp;</p>
+<p>You may choose to create the batch file automatically by clicking "Download File" link below, or doing it the manual way.</p>
+<p>&nbsp;</p>
+<p>Ensure you select all the text below and copy to a word processor. Paste all the code and select "Save As...". Name the file "power.bat" without the quotations.</p>
+<p>&nbsp;</p>
+<p>Then run the batch file to change the power plan settings.</p>
+<p>&nbsp;</p>
+<input type="button" value="Highlight All" onclick="javascript:this.form.codeToCopy.focus();this.form.codeToCopy.select();" tabindex="64"/> 
+<textarea id="ResultXml" name="codeToCopy" class="c1" readonly="readonly" rows="1" cols="1" tabindex="65">
+</textarea>
+</form>
+<div id="generated">
+<a href="#" id="DownloadLink">Download File</a>
+</div>
+</div>
+<div class="contentText">
+<p>&nbsp;</p>
+<p>Don't forget to follow us on Facebook.</p>
+<p>&nbsp;</p>
+<a href="www.facebook.com/windowsafg/" target="_blank"><img src="images/facebookicon.png" width="50" height="50" border="0" alt=""/></a>
+</div>  
+</div>
+<div id="footer">Copyright &#169; 2012 - 2023 | 64532</div>
+
+</body>
+</html>
